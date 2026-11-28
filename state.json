@@ -6477,11 +6477,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"Systems Intern remoto Brasil\", \"Estágio NOC Belo Horizonte MG\", \"Estágio NOC Contagem MG\", \"Estágio NOC Nova Lima MG\", \"Estágio NOC remoto Brasil\", \"NOC Intern Belo Horizonte MG\", \"NOC Intern Contagem MG\", \"NOC Intern Nova Lima MG\", \"NOC Intern remoto Brasil\", \"Estágio Monitoramento Belo Horizonte MG\", \"Estágio Monitoramento Contagem MG\", \"Estágio Monitoramento Nova Lima MG\", \"Estágio Monitoramento remoto Brasil\", \"Monitoring Intern Belo Horizonte MG\", \"Monitoring Intern Contagem MG\", \"Monitoring Intern Nova Lima MG\"], \"errors\": 0, \"urls\": [], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 29, \"board_failures\": 0, \"fetched\": 33, \"fetch_errors\": 7, \"eligible\": 0, \"rejected\": 27, \"pending\": 6, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2026-11-28T22:51:17.173184+00:00",
         "id": 238,
         "started": "2026-11-28T22:50:53.276236+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
