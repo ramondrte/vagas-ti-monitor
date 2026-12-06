@@ -6826,11 +6826,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"e-Core carreiras estágio TI governança infraestrutura suporte\", \"LUZA Group carreiras estágio TI governança infraestrutura suporte\", \"Wyntech carreiras estágio TI governança infraestrutura suporte\", \"Vivo carreiras estágio TI governança infraestrutura suporte\", \"TIM carreiras estágio TI governança infraestrutura suporte\", \"Accenture carreiras estágio TI governança infraestrutura suporte\", \"Deloitte carreiras estágio TI governança infraestrutura suporte\", \"EY carreiras estágio TI governança infraestrutura suporte\", \"KPMG carreiras estágio TI governança infraestrutura suporte\", \"PwC carreiras estágio TI governança infraestrutura suporte\", \"Estágio Governança de TI Belo Horizonte MG\", \"Estágio Governança de TI Contagem MG\", \"Estágio Governança de TI Nova Lima MG\", \"Estágio Governança de TI remoto Brasil\", \"Estagiário Governança de TI Belo Horizonte MG\", \"Estagiário Governança de TI Contagem MG\"], \"errors\": 0, \"urls\": [\"https://www.linkedin.com/company/accenture\", \"https://www.linkedin.com/company/deloitte\", \"https://www.linkedin.com/company/ernstandyoung\", \"https://www.linkedin.com/company/kpmg\", \"https://www.linkedin.com/company/kpmg-us\", \"https://www.linkedin.com/company/luza-group\"], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 30, \"board_failures\": 0, \"fetched\": 30, \"fetch_errors\": 10, \"eligible\": 0, \"rejected\": 14, \"pending\": 16, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2026-12-06T13:40:36.419880+00:00",
         "id": 254,
         "started": "2026-12-06T13:40:10.673840+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
