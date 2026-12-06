@@ -953,6 +953,10 @@
       {
         "alias": "url:https://wyntech.gupy.io/jobs/12943168",
         "job_id": "a0615002e1df86f06c1bfc2a0aba330a59a4cd4dd47d99dad4d9db27eedf4f57"
+      },
+      {
+        "alias": "url:https://wyntech.gupy.io/jobs/12947523",
+        "job_id": "1bfe38fe2b153891a8ade04ea2715f9b33a8b97e1d66e7a4c75d4c9490e6b7b9"
       }
     ],
     "candidates": [
@@ -1128,7 +1132,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-09-29T00:26:27.140430+00:00",
-        "last_seen": "2026-12-04T22:35:55.287349+00:00",
+        "last_seen": "2026-12-06T21:57:14.931974+00:00",
         "source": "Listagem oficial https://cadastra.gupy.io/",
         "url": "https://cadastra.gupy.io/jobs/12437506"
       },
@@ -1216,7 +1220,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-15T22:26:33.623618+00:00",
-        "last_seen": "2026-12-04T22:35:52.901665+00:00",
+        "last_seen": "2026-12-06T21:57:12.919174+00:00",
         "source": "Listagem oficial https://cadastra.gupy.io/",
         "url": "https://cadastra.gupy.io/jobs/12718491"
       },
@@ -1256,7 +1260,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-18T22:07:43.086811+00:00",
-        "last_seen": "2026-12-04T15:01:58.046715+00:00",
+        "last_seen": "2026-12-06T21:57:04.373612+00:00",
         "source": "Listagem oficial https://cadastra.gupy.io/",
         "url": "https://cadastra.gupy.io/jobs/12890072"
       },
@@ -1320,7 +1324,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-03T21:49:43.584197+00:00",
-        "last_seen": "2026-12-04T22:35:49.720729+00:00",
+        "last_seen": "2026-12-06T21:57:08.199514+00:00",
         "source": "Bing RSS: site:gupy.io estágio (governança OR infraestrutura OR NOC OR ITSM OR suporte) (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://ie.linkedin.com/in/-sophie-okeeffe"
       },
@@ -1328,7 +1332,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-03T21:49:43.584219+00:00",
-        "last_seen": "2026-12-04T22:35:49.876579+00:00",
+        "last_seen": "2026-12-06T21:57:09.117282+00:00",
         "source": "Bing RSS: site:gupy.io estágio (governança OR infraestrutura OR NOC OR ITSM OR suporte) (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://ie.linkedin.com/in/sophie-griffin-8b9934330"
       },
@@ -1336,7 +1340,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-03T21:49:43.584180+00:00",
-        "last_seen": "2026-12-04T22:35:49.613864+00:00",
+        "last_seen": "2026-12-06T21:57:07.033778+00:00",
         "source": "Bing RSS: site:gupy.io estágio (governança OR infraestrutura OR NOC OR ITSM OR suporte) (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://ir.linkedin.com/in/shokoufeh-aalaei-60b5a07a"
       },
@@ -1344,7 +1348,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-26T12:50:10.429371+00:00",
-        "last_seen": "2026-12-04T15:01:59.854640+00:00",
+        "last_seen": "2026-12-06T21:57:05.106282+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://job-boards.greenhouse.io/ionq/jobs/5805513004"
       },
@@ -1352,7 +1356,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-26T12:50:10.429429+00:00",
-        "last_seen": "2026-12-04T15:02:01.097896+00:00",
+        "last_seen": "2026-12-06T21:57:05.548278+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://job-boards.greenhouse.io/ionq/jobs/5818448004"
       },
@@ -1360,7 +1364,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-26T12:50:10.429416+00:00",
-        "last_seen": "2026-12-04T15:02:00.718115+00:00",
+        "last_seen": "2026-12-06T21:57:05.422383+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://job-boards.greenhouse.io/ionq/jobs/5981918004"
       },
@@ -1368,7 +1372,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-26T12:50:10.429399+00:00",
-        "last_seen": "2026-12-04T15:02:00.308754+00:00",
+        "last_seen": "2026-12-06T21:57:05.287852+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://job-boards.greenhouse.io/ionq/jobs/5994825004?gh_src=my.greenhouse.search"
       },
@@ -1376,7 +1380,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-26T12:50:10.429076+00:00",
-        "last_seen": "2026-12-04T15:01:58.822298+00:00",
+        "last_seen": "2026-12-06T21:57:04.800379+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://job-boards.greenhouse.io/ionq/jobs/6001723004"
       },
@@ -1384,7 +1388,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-26T12:50:10.429344+00:00",
-        "last_seen": "2026-12-04T15:01:59.420474+00:00",
+        "last_seen": "2026-12-06T21:57:04.944341+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://job-boards.greenhouse.io/ionq/jobs/6001768004?gh_src=79b8e2bf4us"
       },
@@ -1392,7 +1396,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-26T12:50:10.429507+00:00",
-        "last_seen": "2026-12-04T22:35:48.872655+00:00",
+        "last_seen": "2026-12-06T21:57:06.040626+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://job-boards.greenhouse.io/ionq/jobs/6008408004"
       },
@@ -1400,7 +1404,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-26T12:50:10.429492+00:00",
-        "last_seen": "2026-12-04T15:02:01.897326+00:00",
+        "last_seen": "2026-12-06T21:57:05.827453+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://job-boards.greenhouse.io/ionq/jobs/6009486004?gh_src=my.greenhouse.search"
       },
@@ -1408,7 +1412,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-26T12:50:10.429527+00:00",
-        "last_seen": "2026-12-04T22:35:49.259953+00:00",
+        "last_seen": "2026-12-06T21:57:06.183473+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://job-boards.greenhouse.io/ionq/jobs/6017983004?gh_src=navad"
       },
@@ -1416,7 +1420,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-26T12:50:10.429452+00:00",
-        "last_seen": "2026-12-04T15:02:01.513136+00:00",
+        "last_seen": "2026-12-06T21:57:05.669414+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://job-boards.greenhouse.io/ionq/jobs/6107170004?gh_src=Breakthrough+Energy+Ventures+job+board"
       },
@@ -1568,7 +1572,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-09-29T00:26:26.645950+00:00",
-        "last_seen": "2026-12-04T15:01:58.273577+00:00",
+        "last_seen": "2026-12-06T21:57:04.459489+00:00",
         "source": "Listagem oficial https://programadeestagiosantacasabh.gupy.io/",
         "url": "https://programadeestagiosantacasabh.gupy.io/jobs/11282545"
       },
@@ -1576,7 +1580,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-15T22:26:33.478265+00:00",
-        "last_seen": "2026-12-04T22:35:52.725111+00:00",
+        "last_seen": "2026-12-06T21:57:12.831972+00:00",
         "source": "Listagem oficial https://programadeestagiosantacasabh.gupy.io/",
         "url": "https://programadeestagiosantacasabh.gupy.io/jobs/11416187"
       },
@@ -1592,7 +1596,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-09-29T00:26:26.646001+00:00",
-        "last_seen": "2026-12-04T22:35:55.001792+00:00",
+        "last_seen": "2026-12-06T21:57:14.747102+00:00",
         "source": "Listagem oficial https://programadeestagiosantacasabh.gupy.io/",
         "url": "https://programadeestagiosantacasabh.gupy.io/jobs/11843702"
       },
@@ -1624,7 +1628,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-09-29T00:26:26.646026+00:00",
-        "last_seen": "2026-12-04T22:35:55.123195+00:00",
+        "last_seen": "2026-12-06T21:57:14.831868+00:00",
         "source": "Listagem oficial https://programadeestagiosantacasabh.gupy.io/",
         "url": "https://programadeestagiosantacasabh.gupy.io/jobs/12041035"
       },
@@ -1672,7 +1676,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-09-29T00:26:26.645926+00:00",
-        "last_seen": "2026-12-04T15:01:57.802220+00:00",
+        "last_seen": "2026-12-06T21:57:04.281053+00:00",
         "source": "Listagem oficial https://programadeestagiosantacasabh.gupy.io/",
         "url": "https://programadeestagiosantacasabh.gupy.io/jobs/12436417"
       },
@@ -1688,7 +1692,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-09-29T00:26:26.645976+00:00",
-        "last_seen": "2026-12-04T22:35:54.381871+00:00",
+        "last_seen": "2026-12-06T21:57:14.279032+00:00",
         "source": "Listagem oficial https://programadeestagiosantacasabh.gupy.io/",
         "url": "https://programadeestagiosantacasabh.gupy.io/jobs/12443459"
       },
@@ -2184,7 +2188,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-07T08:48:51.195369+00:00",
-        "last_seen": "2026-12-04T22:35:52.016304+00:00",
+        "last_seen": "2026-12-06T21:57:12.152660+00:00",
         "source": "Bing RSS: Analista Júnior TI Contagem MG",
         "url": "https://www.indeed.com/q-Remote-Sales-Representative-jobs.html"
       },
@@ -2192,7 +2196,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-07T08:48:51.195634+00:00",
-        "last_seen": "2026-12-04T22:35:53.123797+00:00",
+        "last_seen": "2026-12-06T21:57:13.010610+00:00",
         "source": "Bing RSS: Analista Júnior TI Contagem MG",
         "url": "https://www.indeed.com/q-Remote-Sales-jobs.html"
       },
@@ -2208,7 +2212,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-30T15:42:42.578434+00:00",
-        "last_seen": "2026-12-04T22:35:49.212008+00:00",
+        "last_seen": "2026-12-06T21:57:06.166119+00:00",
         "source": "Bing RSS: Security Operations Intern Belo Horizonte MG",
         "url": "https://www.indeed.com/q-Security-l-Keller,-TX-jobs.html"
       },
@@ -2280,7 +2284,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-20T22:22:57.262940+00:00",
-        "last_seen": "2026-12-04T22:35:53.929058+00:00",
+        "last_seen": "2026-12-06T21:57:13.702143+00:00",
         "source": "Bing RSS: Estágio Sistemas Contagem MG",
         "url": "https://www.linkedin.com/company/eclipse-co-llc"
       },
@@ -2296,7 +2300,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-03T21:49:44.985177+00:00",
-        "last_seen": "2026-12-04T22:35:49.970379+00:00",
+        "last_seen": "2026-12-06T21:57:09.770339+00:00",
         "source": "Bing RSS: site:greenhouse.com estágio (governança OR infraestrutura OR NOC OR ITSM OR suporte) (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://www.linkedin.com/company/jaeckle-distributors"
       },
@@ -2344,7 +2348,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-03T21:25:29.320444+00:00",
-        "last_seen": "2026-12-04T22:35:50.618997+00:00",
+        "last_seen": "2026-12-06T21:57:10.447884+00:00",
         "source": "Bing RSS: PwC carreiras estágio TI governança infraestrutura suporte",
         "url": "https://www.linkedin.com/company/pwc"
       },
@@ -2400,7 +2404,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-24T13:56:12.796847+00:00",
-        "last_seen": "2026-12-04T22:35:55.510374+00:00",
+        "last_seen": "2026-12-06T21:57:15.053274+00:00",
         "source": "Bing RSS: estágio tecnologia \"monitoramento\" (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://www.linkedin.com/help/linkedin/answer/a529062"
       },
@@ -2424,7 +2428,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-23T01:37:05.881633+00:00",
-        "last_seen": "2026-12-04T22:35:51.731195+00:00",
+        "last_seen": "2026-12-06T21:57:11.425815+00:00",
         "source": "Bing RSS: Analista de Governança de TI Júnior remoto Brasil",
         "url": "https://www.linkedin.com/in/crazylamplady"
       },
@@ -2488,7 +2492,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-03T21:49:43.584156+00:00",
-        "last_seen": "2026-12-04T22:35:49.501669+00:00",
+        "last_seen": "2026-12-06T21:57:06.321177+00:00",
         "source": "Bing RSS: site:gupy.io estágio (governança OR infraestrutura OR NOC OR ITSM OR suporte) (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://www.linkedin.com/in/sophie-jeannin-megnien-07953818"
       },
@@ -2544,7 +2548,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-07T08:48:51.195579+00:00",
-        "last_seen": "2026-12-04T22:35:52.051219+00:00",
+        "last_seen": "2026-12-06T21:57:12.168702+00:00",
         "source": "Bing RSS: Analista Júnior TI Contagem MG",
         "url": "https://www.linkedin.com/jobs/remote-b2b-sales-jobs"
       },
@@ -2552,7 +2556,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-07T08:48:51.195659+00:00",
-        "last_seen": "2026-12-04T22:35:53.187703+00:00",
+        "last_seen": "2026-12-06T21:57:13.032707+00:00",
         "source": "Bing RSS: Analista Júnior TI Contagem MG",
         "url": "https://www.linkedin.com/jobs/remote-b2b-sales-rep-jobs"
       },
@@ -2640,7 +2644,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-03T21:49:43.583927+00:00",
-        "last_seen": "2026-12-04T15:01:58.540190+00:00",
+        "last_seen": "2026-12-06T21:57:04.551753+00:00",
         "source": "Bing RSS: site:gupy.io estágio (governança OR infraestrutura OR NOC OR ITSM OR suporte) (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://www.linkedin.com/pub/dir/Shokoufeh/Aalaei"
       },
@@ -2864,7 +2868,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-23T22:19:09.573320+00:00",
-        "last_seen": "2026-12-04T22:35:54.861264+00:00",
+        "last_seen": "2026-12-06T21:57:14.655079+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12705918"
       },
@@ -2872,7 +2876,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-23T22:19:09.572921+00:00",
-        "last_seen": "2026-12-04T22:35:54.585846+00:00",
+        "last_seen": "2026-12-06T21:57:14.376397+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12750023"
       },
@@ -2880,7 +2884,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-23T22:19:09.573096+00:00",
-        "last_seen": "2026-12-04T22:35:54.708049+00:00",
+        "last_seen": "2026-12-06T21:57:14.551907+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12750027"
       },
@@ -2888,7 +2892,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-23T01:37:12.672783+00:00",
-        "last_seen": "2026-12-04T22:35:51.825076+00:00",
+        "last_seen": "2026-12-06T21:57:12.056154+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12772688"
       },
@@ -2960,7 +2964,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-24T13:56:15.234202+00:00",
-        "last_seen": "2026-12-04T22:35:55.649382+00:00",
+        "last_seen": "2026-12-06T21:57:15.154959+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12903659"
       },
@@ -3016,7 +3020,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-04T22:35:48.653289+00:00",
-        "last_seen": "2026-12-04T22:35:48.653290+00:00",
+        "last_seen": "2026-12-06T21:57:05.955371+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12947523"
       },
@@ -3104,7 +3108,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-11-20T13:08:19.590888+00:00",
         "id": "05acce828510356ee9413e41dafedc41ef38ae153dd0b0684286941dfcc72058",
-        "last_seen": "2026-12-04T15:01:58.272788+00:00",
+        "last_seen": "2026-12-06T21:57:04.459033+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://cadastra.gupy.io/jobs/12890072\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-11-20T13:08:19.590888+00:00\"}",
         "status": "pending"
@@ -3237,9 +3241,18 @@
       },
       {
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
+        "first_seen": "2026-12-06T21:57:06.039929+00:00",
+        "id": "1bfe38fe2b153891a8ade04ea2715f9b33a8b97e1d66e7a4c75d4c9490e6b7b9",
+        "last_seen": "2026-12-06T21:57:06.039993+00:00",
+        "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
+        "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12947523\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-12-06T21:57:06.039929+00:00\"}",
+        "status": "pending"
+      },
+      {
+        "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-10-04T07:01:06.773418+00:00",
         "id": "1f2eb9000f0a02fe2c68db5caf99bb27184458cb21761ee7adb33805e0509ee9",
-        "last_seen": "2026-12-04T22:35:51.730326+00:00",
+        "last_seen": "2026-12-06T21:57:11.425309+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.linkedin.com/company/pwc\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-10-04T07:01:06.773418+00:00\"}",
         "status": "pending"
@@ -3356,7 +3369,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-10-07T22:03:53.958814+00:00",
         "id": "329b80269516b58cf9fa220991df5d91c7f6b7ed2739d2fea69105e34f6ed560",
-        "last_seen": "2026-12-04T22:35:53.928236+00:00",
+        "last_seen": "2026-12-06T21:57:13.701674+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.linkedin.com/jobs/remote-b2b-sales-rep-jobs\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-10-07T22:03:53.958814+00:00\"}",
         "status": "pending"
@@ -3365,7 +3378,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-10-24T12:46:00.034927+00:00",
         "id": "33beef5442dc62d8948875c3312cae9902c07046b9b8e2890ace330cb79b0b10",
-        "last_seen": "2026-12-04T22:35:54.707181+00:00",
+        "last_seen": "2026-12-06T21:57:14.551364+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12750023\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-10-24T12:46:00.034927+00:00\"}",
         "status": "pending"
@@ -3572,9 +3585,9 @@
         "fingerprint": "74b037247a7198d7423503c732df6e1541de7c1722cf6a5d2bc072a0253c4ff5",
         "first_seen": "2026-09-29T00:26:31.216034+00:00",
         "id": "4c558dbc136229784a257de71b5132685d8445a52306e706094274f0006fd54e",
-        "last_seen": "2026-12-04T22:35:55.281846+00:00",
+        "last_seen": "2026-12-06T21:57:14.931373+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Programa de Estágio - Santa Casa BH\", \"title\": \"Estágio Nível Superior em Enfermagem - Ambulatório de Autismo\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/12041035\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"programadeestagiosantacasabh.gupy.io\", \"found_at\": \"2026-09-29T00:26:31.216034+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-04T22:35:55.281458+00:00\", \"description_hash\": \"dea897716989829b0298276ec5a7b53c149007c12a1bf520c6e63fb0c091e7fb\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Programa de Estágio - Santa Casa BH\", \"title\": \"Estágio Nível Superior em Enfermagem - Ambulatório de Autismo\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/12041035\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"programadeestagiosantacasabh.gupy.io\", \"found_at\": \"2026-09-29T00:26:31.216034+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-06T21:57:14.931005+00:00\", \"description_hash\": \"dea897716989829b0298276ec5a7b53c149007c12a1bf520c6e63fb0c091e7fb\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -3644,7 +3657,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-10-24T12:46:00.709222+00:00",
         "id": "58a957b9be03560718a16708d29395caf2cf1b4be3d1625537c96c1dc9db82c8",
-        "last_seen": "2026-12-04T22:35:55.000888+00:00",
+        "last_seen": "2026-12-06T21:57:14.746655+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12705918\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"found_at\": \"2026-10-24T12:46:00.709222+00:00\"}",
         "status": "rejected"
@@ -3662,7 +3675,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-09-29T00:26:30.821827+00:00",
         "id": "5ac0676c4ce4efb86b8b3edff25687aa13ded75c8b59cad523462d71880438d8",
-        "last_seen": "2026-12-04T22:35:54.584994+00:00",
+        "last_seen": "2026-12-06T21:57:14.375960+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/12443459\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"found_at\": \"2026-09-29T00:26:30.821827+00:00\"}",
         "status": "rejected"
@@ -3752,9 +3765,9 @@
         "fingerprint": "202be6fb057bea15c80344f1c1d7b464bd8df48694a79fef820634142fea12fe",
         "first_seen": "2026-09-29T00:26:31.482390+00:00",
         "id": "65f39d45b52c01a095ba5e94b806cca01a06a6eb5b706ecd1dd309753f58b226",
-        "last_seen": "2026-12-04T22:35:55.509493+00:00",
+        "last_seen": "2026-12-06T21:57:15.052686+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Cadastra\", \"title\": \"Account Analista Pleno | São Paulo\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://cadastra.gupy.io/jobs/12437506\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"cadastra.gupy.io\", \"found_at\": \"2026-09-29T00:26:31.482390+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-04T22:35:55.509016+00:00\", \"description_hash\": \"32fd3f853b896fb0ff7448a28e03719b32c97f6ad4531af42b563cf601c74adf\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Cadastra\", \"title\": \"Account Analista Pleno | São Paulo\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://cadastra.gupy.io/jobs/12437506\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"cadastra.gupy.io\", \"found_at\": \"2026-09-29T00:26:31.482390+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-06T21:57:15.052197+00:00\", \"description_hash\": \"32fd3f853b896fb0ff7448a28e03719b32c97f6ad4531af42b563cf601c74adf\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -3788,7 +3801,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-10-21T13:55:37.694061+00:00",
         "id": "6747fad9a2043407034c829e436a71f9d03c60dc50fb11f530925a4fc18621f9",
-        "last_seen": "2026-12-04T22:35:54.381008+00:00",
+        "last_seen": "2026-12-06T21:57:14.278577+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.linkedin.com/company/eclipse-co-llc\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-10-21T13:55:37.694061+00:00\"}",
         "status": "pending"
@@ -4103,9 +4116,9 @@
         "fingerprint": "e95e8a2fb4e77eccb052ae79c75a00fe450c2314ce02e15539443cd1ba9669c5",
         "first_seen": "2026-10-16T13:19:55.811178+00:00",
         "id": "9eb70760d1e0c1ce7f7757a64a590674162f6ef485d6f3644f2c0b295b980382",
-        "last_seen": "2026-12-04T22:35:52.900529+00:00",
+        "last_seen": "2026-12-06T21:57:12.918748+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Programa de Estágio - Santa Casa BH\", \"title\": \"Estágio Nível Médio - Técnico em Enfermagem - Hemodiálise  \", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/11416187\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"programadeestagiosantacasabh.gupy.io\", \"found_at\": \"2026-10-16T13:19:55.811178+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-04T22:35:52.900139+00:00\", \"description_hash\": \"551c0046dd9e287499965727e33b29f6da134a0cea4ae6727c19af9023a47748\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Programa de Estágio - Santa Casa BH\", \"title\": \"Estágio Nível Médio - Técnico em Enfermagem - Hemodiálise  \", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/11416187\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"programadeestagiosantacasabh.gupy.io\", \"found_at\": \"2026-10-16T13:19:55.811178+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-06T21:57:12.918441+00:00\", \"description_hash\": \"551c0046dd9e287499965727e33b29f6da134a0cea4ae6727c19af9023a47748\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -4157,7 +4170,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-11-26T12:50:28.545316+00:00",
         "id": "a3589783b85c27f42bd222601310e2a21aa0fbb51de67b16d7b731b0cbf0252b",
-        "last_seen": "2026-12-04T22:35:55.765393+00:00",
+        "last_seen": "2026-12-06T21:57:15.257757+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12903659\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-11-26T12:50:28.545316+00:00\"}",
         "status": "pending"
@@ -4310,9 +4323,9 @@
         "fingerprint": "88f46e34187903d0f295f4425cd10690d85139bb6809b8e9d283edf8d7371bab",
         "first_seen": "2026-09-29T00:26:30.630588+00:00",
         "id": "c006f41c04dc4c8a12448aaec606f157d1ca33ed91a20c599a89d110c1878dde",
-        "last_seen": "2026-12-04T15:01:58.539373+00:00",
+        "last_seen": "2026-12-06T21:57:04.551167+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Programa de Estágio - Santa Casa BH\", \"title\": \"Estágio Nível Médio - Técnico de Farmácia - Farmácia Satélite  \", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/11282545\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"programadeestagiosantacasabh.gupy.io\", \"found_at\": \"2026-09-29T00:26:30.630588+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-04T15:01:58.538940+00:00\", \"description_hash\": \"f5a2c9f86e7b163a2583f449b280f228dc1ada9295d8ab001d9e11767a52b0bf\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Programa de Estágio - Santa Casa BH\", \"title\": \"Estágio Nível Médio - Técnico de Farmácia - Farmácia Satélite  \", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/11282545\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"programadeestagiosantacasabh.gupy.io\", \"found_at\": \"2026-09-29T00:26:30.630588+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-06T21:57:04.550737+00:00\", \"description_hash\": \"f5a2c9f86e7b163a2583f449b280f228dc1ada9295d8ab001d9e11767a52b0bf\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -4373,7 +4386,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-11-05T00:25:27.610971+00:00",
         "id": "c87919c5d3ec55a78ca508a64639e2f43756b24751968d96897df4e8fae803f3",
-        "last_seen": "2026-12-04T22:35:50.618117+00:00",
+        "last_seen": "2026-12-06T21:57:10.447344+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.linkedin.com/company/jaeckle-distributors\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-11-05T00:25:27.610971+00:00\"}",
         "status": "pending"
@@ -4382,7 +4395,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-11-28T08:01:58.944347+00:00",
         "id": "c89f8f21320c8462553eaa7c9bc4d1a1ac3f889b08a709c0c30a4c18f8cc6724",
-        "last_seen": "2026-12-04T22:35:49.500809+00:00",
+        "last_seen": "2026-12-06T21:57:06.320668+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.ionq.com/careers\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-11-28T08:01:58.944347+00:00\"}",
         "status": "pending"
@@ -4400,7 +4413,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-11-26T12:50:28.312047+00:00",
         "id": "ca62017ddb37c7ff9e523509716a7b5a0fc02d1bbdfd16c60d18d990c9188d7f",
-        "last_seen": "2026-12-04T22:35:55.648567+00:00",
+        "last_seen": "2026-12-06T21:57:15.154521+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.linkedin.com/help/linkedin/answer/a529062\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-11-26T12:50:28.312047+00:00\"}",
         "status": "pending"
@@ -4445,16 +4458,16 @@
         "fingerprint": "41087f6b62ea9906b055517478d34abda1c43a7d46e6cdc1c4631f5b2e2c929a",
         "first_seen": "2026-09-29T00:26:31.025502+00:00",
         "id": "d04d776456002ce1d3806f60fe8bc3be5116d09580d37b80304d676fc4016c76",
-        "last_seen": "2026-12-04T22:35:55.122258+00:00",
+        "last_seen": "2026-12-06T21:57:14.831317+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Programa de Estágio - Santa Casa BH\", \"title\": \"Estágio Nível Superior - Comercial - Faculdade de Saúde Santa Casa BH\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/11843702\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"programadeestagiosantacasabh.gupy.io\", \"found_at\": \"2026-09-29T00:26:31.025502+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-04T22:35:55.121857+00:00\", \"description_hash\": \"f8b6e9682f874a751f238a62c373567e8ad8ffa46add0b62b726d845a954d9a6\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Programa de Estágio - Santa Casa BH\", \"title\": \"Estágio Nível Superior - Comercial - Faculdade de Saúde Santa Casa BH\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/11843702\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"programadeestagiosantacasabh.gupy.io\", \"found_at\": \"2026-09-29T00:26:31.025502+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-06T21:57:14.830941+00:00\", \"description_hash\": \"f8b6e9682f874a751f238a62c373567e8ad8ffa46add0b62b726d845a954d9a6\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-09-29T00:26:30.454240+00:00",
         "id": "d2075b97831568107c532374b5f6ce4457f63147e16f5769f1c4cf3b96c45589",
-        "last_seen": "2026-12-04T15:01:58.045859+00:00",
+        "last_seen": "2026-12-06T21:57:04.373024+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/12436417\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"found_at\": \"2026-09-29T00:26:30.454240+00:00\"}",
         "status": "rejected"
@@ -4517,7 +4530,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-10-24T12:46:00.226603+00:00",
         "id": "dbc117bef5f1b8faa79903b744d338d9848ea248cedf9a2fcea5763d4bb9765e",
-        "last_seen": "2026-12-04T22:35:54.860463+00:00",
+        "last_seen": "2026-12-06T21:57:14.654601+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12750027\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-10-24T12:46:00.226603+00:00\"}",
         "status": "pending"
@@ -4535,7 +4548,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-10-23T18:28:12.347824+00:00",
         "id": "e18bdb2d7c4f94e29ab7dea0943c711b6aad93833f3eece018f9ee7f23811d6e",
-        "last_seen": "2026-12-04T22:35:52.015436+00:00",
+        "last_seen": "2026-12-06T21:57:12.152227+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12772688\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"found_at\": \"2026-10-23T18:28:12.347824+00:00\"}",
         "status": "rejected"
@@ -4544,9 +4557,9 @@
         "fingerprint": "257f02d7da75948d109af93bc9afead15967c44c857043a0f66438b17ebcc493",
         "first_seen": "2026-10-16T13:19:55.901543+00:00",
         "id": "e399af98b92ca41af90cbc1baf1eff4bfa75a681a3c394cea208053689d12307",
-        "last_seen": "2026-12-04T22:35:53.115699+00:00",
+        "last_seen": "2026-12-06T21:57:13.010052+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Cadastra\", \"title\": \"Analista de Dados Pleno | Dataviz & Análises\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://cadastra.gupy.io/jobs/12718491\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"cadastra.gupy.io\", \"found_at\": \"2026-10-16T13:19:55.901543+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-04T22:35:53.115305+00:00\", \"description_hash\": \"017e28403b604204aab27dfb5f67c885be7896c8c6d73001fba0d912ace0ba50\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Cadastra\", \"title\": \"Analista de Dados Pleno | Dataviz & Análises\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://cadastra.gupy.io/jobs/12718491\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"cadastra.gupy.io\", \"found_at\": \"2026-10-16T13:19:55.901543+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-06T21:57:13.009659+00:00\", \"description_hash\": \"017e28403b604204aab27dfb5f67c885be7896c8c6d73001fba0d912ace0ba50\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -4760,7 +4773,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-10-07T22:03:53.243556+00:00",
         "id": "ff47684082ce62a42aa6bd1ed147947fa0e3ec114876a58bd077e2301900189b",
-        "last_seen": "2026-12-04T22:35:52.724254+00:00",
+        "last_seen": "2026-12-06T21:57:12.831526+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.linkedin.com/jobs/remote-b2b-sales-jobs\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-10-07T22:03:53.243556+00:00\"}",
         "status": "pending"
@@ -4796,7 +4809,7 @@
     "meta": [
       {
         "key": "query_cursor",
-        "value": "6"
+        "value": "22"
       }
     ],
     "runs": [
@@ -6831,6 +6844,14 @@
         "id": 254,
         "started": "2026-12-06T13:40:10.673840+00:00",
         "status": "ok"
+      },
+      {
+        "command": "cloud:live",
+        "detail": null,
+        "finished": null,
+        "id": 255,
+        "started": "2026-12-06T21:56:52.882101+00:00",
+        "status": "running"
       }
     ],
     "sent": [
