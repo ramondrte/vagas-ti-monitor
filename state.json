@@ -6887,11 +6887,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"Estágio Gestão de Serviços de TI Nova Lima MG\", \"Estágio Gestão de Serviços de TI remoto Brasil\", \"Estágio ITSM Belo Horizonte MG\", \"Estágio ITSM Contagem MG\", \"Estágio ITSM Nova Lima MG\", \"Estágio ITSM remoto Brasil\", \"ITSM Intern Belo Horizonte MG\", \"ITSM Intern Contagem MG\", \"ITSM Intern Nova Lima MG\", \"ITSM Intern remoto Brasil\", \"Estágio Processos de TI Belo Horizonte MG\", \"Estágio Processos de TI Contagem MG\", \"Estágio Processos de TI Nova Lima MG\", \"Estágio Processos de TI remoto Brasil\", \"Estágio Controles de TI Belo Horizonte MG\", \"Estágio Controles de TI Contagem MG\"], \"errors\": 0, \"urls\": [\"https://members.linkedin.com/apps\", \"https://members.linkedin.com/en-gb/download-the-linkedin-app\", \"https://www.linkedin.com/help/learning/answer/a515748/downloading-the-linkedin-mobile-app?lang=en-US\", \"https://www.linkedin.com/help/linkedin/answer/a515748/downloading-the-linkedin-iphone-or-ipad-application?intendedLocale=en&lang=en-us\"], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 30, \"board_failures\": 0, \"fetched\": 31, \"fetch_errors\": 9, \"eligible\": 0, \"rejected\": 21, \"pending\": 10, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2026-12-07T03:36:22.647824+00:00",
         "id": 256,
         "started": "2026-12-07T03:35:51.111994+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
