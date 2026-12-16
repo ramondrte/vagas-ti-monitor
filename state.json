@@ -171,6 +171,46 @@
         "job_id": "2b24aa8a9ab6e5cd38580fc6b3ef92109d31a35d0a0d2a364fbd18be3ac3f17e"
       },
       {
+        "alias": "url:https://apg-gov.gupy.io/jobs/10644975",
+        "job_id": "eaddb498b56daf1d306d8e04df06784e690b8f1b78bf8b431af50544dc2c0253"
+      },
+      {
+        "alias": "url:https://apg-gov.gupy.io/jobs/10670487",
+        "job_id": "37f66d0eb1dcd069399855132984712343e8ba02f9634019a3340303718cf322"
+      },
+      {
+        "alias": "url:https://apg-gov.gupy.io/jobs/10670556",
+        "job_id": "2de1217129572c3fae81923caba32d57e60d628a73ec8c791705d9a75b956269"
+      },
+      {
+        "alias": "url:https://apg-gov.gupy.io/jobs/12645831",
+        "job_id": "c6f677a351a4f589910f1bab35c2618a0f72063b187dad80f8b57c35612263b3"
+      },
+      {
+        "alias": "url:https://apg-gov.gupy.io/jobs/12892268",
+        "job_id": "19f8e598c1b7101162c11fc623cd0f00f9342349a2858d58579791cf0889f503"
+      },
+      {
+        "alias": "url:https://apg-gov.gupy.io/jobs/12964479",
+        "job_id": "ee8bef290fe96c310e289546d35270e8ec9b52a92fb5fdc52ed478759884766a"
+      },
+      {
+        "alias": "url:https://apg-gov.gupy.io/jobs/12964494",
+        "job_id": "012eeca95071126fea309aa5be2715942bf9a3f6bdfc39fc2ee299acacea6ff5"
+      },
+      {
+        "alias": "url:https://apg-gov.gupy.io/jobs/12964533",
+        "job_id": "08e1a965ef21ad266553849d5b30a85d0abc5509d6dd70d9f10ebc70743b38a9"
+      },
+      {
+        "alias": "url:https://apg-gov.gupy.io/jobs/12964534",
+        "job_id": "9fd14e21bc0d2d796b24b80522871ac7817354fff04967f26f0bf59838cc0600"
+      },
+      {
+        "alias": "url:https://apg-gov.gupy.io/jobs/12964561",
+        "job_id": "a8767be76f698bf4f3727ee6332fe4640f8a848dc19223ef93043329d5883c13"
+      },
+      {
         "alias": "url:https://au.linkedin.com/in/lisa-pryor-1612b7b5",
         "job_id": "fcf437369c1312fad1f79b86f28cf19f93ad028cb3473fe9474a3f627e53fc7c"
       },
@@ -1044,7 +1084,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-13T01:17:49.795348+00:00",
-        "last_seen": "2026-12-13T01:17:49.795349+00:00",
+        "last_seen": "2026-12-16T21:49:55.205158+00:00",
         "source": "Bing RSS: Estágio Segurança da Informação Belo Horizonte MG",
         "url": "https://apg-gov.gupy.io/jobs/10644975"
       },
@@ -1052,7 +1092,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-13T01:17:49.795335+00:00",
-        "last_seen": "2026-12-13T01:17:49.795336+00:00",
+        "last_seen": "2026-12-16T21:49:55.060070+00:00",
         "source": "Bing RSS: Estágio Segurança da Informação Belo Horizonte MG",
         "url": "https://apg-gov.gupy.io/jobs/10670487"
       },
@@ -1060,7 +1100,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-13T01:17:49.795359+00:00",
-        "last_seen": "2026-12-13T01:17:49.795361+00:00",
+        "last_seen": "2026-12-16T21:49:55.340262+00:00",
         "source": "Bing RSS: Estágio Segurança da Informação Belo Horizonte MG",
         "url": "https://apg-gov.gupy.io/jobs/10670556"
       },
@@ -1068,7 +1108,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-13T01:17:49.795298+00:00",
-        "last_seen": "2026-12-13T01:17:49.795299+00:00",
+        "last_seen": "2026-12-16T21:49:54.641415+00:00",
         "source": "Bing RSS: Estágio Segurança da Informação Belo Horizonte MG",
         "url": "https://apg-gov.gupy.io/jobs/12645831"
       },
@@ -1076,7 +1116,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-13T01:17:49.795312+00:00",
-        "last_seen": "2026-12-13T01:17:49.795313+00:00",
+        "last_seen": "2026-12-16T21:49:54.776024+00:00",
         "source": "Bing RSS: Estágio Segurança da Informação Belo Horizonte MG",
         "url": "https://apg-gov.gupy.io/jobs/12892268"
       },
@@ -1084,7 +1124,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-13T01:17:49.795323+00:00",
-        "last_seen": "2026-12-13T01:17:49.795325+00:00",
+        "last_seen": "2026-12-16T21:49:54.916557+00:00",
         "source": "Bing RSS: Estágio Segurança da Informação Belo Horizonte MG",
         "url": "https://apg-gov.gupy.io/jobs/12964479"
       },
@@ -1092,7 +1132,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-13T01:17:49.795279+00:00",
-        "last_seen": "2026-12-13T01:17:49.795280+00:00",
+        "last_seen": "2026-12-16T21:49:54.527880+00:00",
         "source": "Bing RSS: Estágio Segurança da Informação Belo Horizonte MG",
         "url": "https://apg-gov.gupy.io/jobs/12964494"
       },
@@ -1100,7 +1140,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-13T01:17:49.795218+00:00",
-        "last_seen": "2026-12-13T01:17:49.795221+00:00",
+        "last_seen": "2026-12-16T21:49:54.178644+00:00",
         "source": "Bing RSS: Estágio Segurança da Informação Belo Horizonte MG",
         "url": "https://apg-gov.gupy.io/jobs/12964533"
       },
@@ -1108,7 +1148,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-13T01:17:49.795264+00:00",
-        "last_seen": "2026-12-13T01:17:49.795265+00:00",
+        "last_seen": "2026-12-16T21:49:54.349591+00:00",
         "source": "Bing RSS: Estágio Segurança da Informação Belo Horizonte MG",
         "url": "https://apg-gov.gupy.io/jobs/12964534"
       },
@@ -1116,7 +1156,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-13T01:17:49.794980+00:00",
-        "last_seen": "2026-12-13T01:17:49.794996+00:00",
+        "last_seen": "2026-12-16T21:49:53.865062+00:00",
         "source": "Bing RSS: Estágio Segurança da Informação Belo Horizonte MG",
         "url": "https://apg-gov.gupy.io/jobs/12964561"
       },
@@ -1124,7 +1164,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-03T06:37:00.520355+00:00",
-        "last_seen": "2026-12-12T08:49:54.885261+00:00",
+        "last_seen": "2026-12-16T21:49:46.141341+00:00",
         "source": "Bing RSS: estágio tecnologia \"N2\" (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://au.linkedin.com/in/lisa-pryor-1612b7b5"
       },
@@ -1138,9 +1178,9 @@
       },
       {
         "document": null,
-        "error": null,
+        "error": "HTTPError",
         "first_seen": "2026-11-18T04:31:33.328082+00:00",
-        "last_seen": "2026-12-12T08:49:58.154627+00:00",
+        "last_seen": "2026-12-16T21:49:48.195393+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Bronson-Battle-Creek/Practice-Support-Assistant--Clinic-Receptionist----36-hrs-week---Bronson-Orthopedic-Specialists---Battle-Creek_JOB49779"
       },
@@ -1148,47 +1188,47 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-18T04:31:33.328054+00:00",
-        "last_seen": "2026-12-12T08:49:58.104270+00:00",
+        "last_seen": "2026-12-16T21:49:48.150008+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Bronson-Cancer-Center---Kalamazoo/Registered-Nurse-Chemotherapy-Infusion--Part-time--30-hours-per-pay-period----Monday-Friday--Bronson-Cancer-Center---Kalamazoo_JOB50784"
       },
       {
         "document": null,
-        "error": null,
+        "error": "HTTPError",
         "first_seen": "2026-11-18T04:31:33.327636+00:00",
-        "last_seen": "2026-12-12T08:49:56.512245+00:00",
+        "last_seen": "2026-12-16T21:49:47.829875+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Bronson-Healthcare-Group/Bronson-Methodist-Hospital-Patient-Representative-Full-Time_JOB51079"
       },
       {
         "document": null,
-        "error": null,
+        "error": "HTTPError",
         "first_seen": "2026-11-18T04:31:33.328102+00:00",
-        "last_seen": "2026-12-12T08:49:58.671981+00:00",
+        "last_seen": "2026-12-16T21:49:48.242021+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Bronson-Methodist-Hospital/BMH-Diagnostic-Imaging-Technologist---Full-Time_JOB22377"
       },
       {
         "document": null,
-        "error": null,
+        "error": "HTTPError",
         "first_seen": "2026-11-18T04:31:33.327917+00:00",
-        "last_seen": "2026-12-12T08:49:56.946643+00:00",
+        "last_seen": "2026-12-16T21:49:47.939347+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Bronson-Methodist-Hospital/Patient-Care-Assistant--Part-Time-Nights--60hrs---Pediatrics--Bronson-Methodist-Hospital--Kalamazoo_JOB51030"
       },
       {
         "document": null,
-        "error": null,
+        "error": "HTTPError",
         "first_seen": "2026-11-18T04:31:33.327954+00:00",
-        "last_seen": "2026-12-12T08:49:57.291723+00:00",
+        "last_seen": "2026-12-16T21:49:47.978985+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Bronson-Methodist-Hospital/Registered-Nurse---PACU---Variable---72-hrs-pp---Bronson-Methodist-Hospital_JOB50982-2"
       },
       {
         "document": null,
-        "error": null,
+        "error": "HTTPError",
         "first_seen": "2026-11-18T04:31:33.328010+00:00",
-        "last_seen": "2026-12-12T08:49:57.701075+00:00",
+        "last_seen": "2026-12-16T21:49:48.026770+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Kalamazoo-252-E-Lovell-St---Bronson-Methodist-Hospital/Registered-Nurse---RN-----Labor---Delivery---Bronson-Methodist-Hospital---Full-time-12D_JOB50978-2"
       },
@@ -1444,7 +1484,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-08T16:51:59.509116+00:00",
-        "last_seen": "2026-12-12T08:49:56.412482+00:00",
+        "last_seen": "2026-12-16T21:49:47.707133+00:00",
         "source": "Listagem oficial https://cadastra.gupy.io/",
         "url": "https://cadastra.gupy.io/jobs/12998110"
       },
@@ -1668,7 +1708,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-25T19:25:01.123780+00:00",
-        "last_seen": "2026-12-12T08:50:00.980905+00:00",
+        "last_seen": "2026-12-16T21:49:50.758421+00:00",
         "source": "Bing RSS: Lhoist carreiras estágio TI governança infraestrutura suporte",
         "url": "https://lhoist.wd3.myworkdayjobs.com/Careers"
       },
@@ -1988,7 +2028,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-19T22:15:30.747044+00:00",
-        "last_seen": "2026-12-12T08:49:53.812089+00:00",
+        "last_seen": "2026-12-16T21:49:44.964442+00:00",
         "source": "Listagem oficial https://programadeestagiosantacasabh.gupy.io/",
         "url": "https://programadeestagiosantacasabh.gupy.io/jobs/12871550"
       },
@@ -2108,7 +2148,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-13T17:39:22.737510+00:00",
-        "last_seen": "2026-12-12T08:49:59.348770+00:00",
+        "last_seen": "2026-12-16T21:49:48.521706+00:00",
         "source": "Listagem oficial https://teknisa.gupy.io/",
         "url": "https://teknisa.gupy.io/jobs/12645776"
       },
@@ -2180,7 +2220,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-16T07:18:30.162034+00:00",
-        "last_seen": "2026-12-12T08:50:01.519498+00:00",
+        "last_seen": "2026-12-16T21:49:51.385655+00:00",
         "source": "Bing RSS: Estagiário de Infraestrutura Belo Horizonte MG",
         "url": "https://uk.linkedin.com/in/carlo-longobardo-1ba876143"
       },
@@ -2236,7 +2276,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-16T11:41:18.285847+00:00",
-        "last_seen": "2026-12-12T08:49:59.328951+00:00",
+        "last_seen": "2026-12-16T21:49:48.479414+00:00",
         "source": "Bing RSS: estágio tecnologia \"controles internos de TI\" (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://www.indeed.com/career-advice/pay-salary/salary-for-accounting-degree"
       },
@@ -2260,7 +2300,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-16T11:41:18.285592+00:00",
-        "last_seen": "2026-12-12T08:49:59.293524+00:00",
+        "last_seen": "2026-12-16T21:49:48.413543+00:00",
         "source": "Bing RSS: estágio tecnologia \"controles internos de TI\" (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://www.indeed.com/career/accountant/salaries/Seattle--WA"
       },
@@ -2612,7 +2652,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-25T19:24:56.552770+00:00",
-        "last_seen": "2026-12-12T08:49:59.846384+00:00",
+        "last_seen": "2026-12-16T21:49:49.522848+00:00",
         "source": "Bing RSS: Stefanini carreiras estágio TI governança infraestrutura suporte",
         "url": "https://www.linkedin.com/company/stefanini"
       },
@@ -2620,7 +2660,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-25T19:24:56.553039+00:00",
-        "last_seen": "2026-12-12T08:50:00.378891+00:00",
+        "last_seen": "2026-12-16T21:49:50.121613+00:00",
         "source": "Bing RSS: Stefanini carreiras estágio TI governança infraestrutura suporte",
         "url": "https://www.linkedin.com/company/stefanini-brasil"
       },
@@ -2636,7 +2676,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-03T06:37:00.520414+00:00",
-        "last_seen": "2026-12-12T08:50:03.896552+00:00",
+        "last_seen": "2026-12-16T21:49:53.494295+00:00",
         "source": "Bing RSS: estágio tecnologia \"N2\" (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://www.linkedin.com/feed"
       },
@@ -2676,7 +2716,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-16T07:18:30.161740+00:00",
-        "last_seen": "2026-12-12T08:49:59.464579+00:00",
+        "last_seen": "2026-12-16T21:49:48.947688+00:00",
         "source": "Bing RSS: Estagiário de Infraestrutura Belo Horizonte MG",
         "url": "https://www.linkedin.com/in/carlo-longobardo-907a4195"
       },
@@ -2708,7 +2748,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-03T06:37:00.520369+00:00",
-        "last_seen": "2026-12-12T08:50:02.136930+00:00",
+        "last_seen": "2026-12-16T21:49:51.994538+00:00",
         "source": "Bing RSS: estágio tecnologia \"N2\" (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://www.linkedin.com/in/lisa-pryor-76115b30"
       },
@@ -2716,7 +2756,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-03T06:37:00.520383+00:00",
-        "last_seen": "2026-12-12T08:50:02.715313+00:00",
+        "last_seen": "2026-12-16T21:49:52.560013+00:00",
         "source": "Bing RSS: estágio tecnologia \"N2\" (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://www.linkedin.com/in/lisa-pryor-80551b68"
       },
@@ -2756,7 +2796,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-07T06:11:56.830128+00:00",
-        "last_seen": "2026-12-12T08:49:53.917595+00:00",
+        "last_seen": "2026-12-16T21:49:45.084149+00:00",
         "source": "Bing RSS: Estágio Help Desk Belo Horizonte MG",
         "url": "https://www.linkedin.com/in/yemisi-egbewole"
       },
@@ -2852,7 +2892,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-03T06:37:00.520395+00:00",
-        "last_seen": "2026-12-12T08:50:03.507839+00:00",
+        "last_seen": "2026-12-16T21:49:53.159137+00:00",
         "source": "Bing RSS: estágio tecnologia \"N2\" (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://www.linkedin.com/posts/future-women_dr-lisa-pryor-started-her-career-in-journalism-activity-7121012183693459457-qEsK"
       },
@@ -2876,7 +2916,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-16T07:18:30.162002+00:00",
-        "last_seen": "2026-12-12T08:50:01.303501+00:00",
+        "last_seen": "2026-12-16T21:49:51.112454+00:00",
         "source": "Bing RSS: Estagiário de Infraestrutura Belo Horizonte MG",
         "url": "https://www.linkedin.com/pub/dir/Carlo/Longobardo"
       },
@@ -2924,7 +2964,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-13T17:39:20.896109+00:00",
-        "last_seen": "2026-12-12T08:49:55.623077+00:00",
+        "last_seen": "2026-12-16T21:49:46.855301+00:00",
         "source": "Bing RSS: Analista de Suporte Júnior Contagem MG",
         "url": "https://www.linkedin.com/school/belvedere-college-s-j-"
       },
@@ -3108,7 +3148,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-13T17:39:22.428455+00:00",
-        "last_seen": "2026-12-12T08:49:56.289291+00:00",
+        "last_seen": "2026-12-16T21:49:47.591056+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12701552"
       },
@@ -3116,7 +3156,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-13T17:39:22.428473+00:00",
-        "last_seen": "2026-12-12T08:49:59.169443+00:00",
+        "last_seen": "2026-12-16T21:49:48.279614+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12701666"
       },
@@ -3124,7 +3164,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-13T17:39:22.428257+00:00",
-        "last_seen": "2026-12-12T08:49:56.155929+00:00",
+        "last_seen": "2026-12-16T21:49:47.443483+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12704676"
       },
@@ -3180,7 +3220,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-07T06:11:59.519106+00:00",
-        "last_seen": "2026-12-12T08:49:54.735620+00:00",
+        "last_seen": "2026-12-16T21:49:45.989944+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12810910"
       },
@@ -3188,7 +3228,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-07T06:11:59.518655+00:00",
-        "last_seen": "2026-12-12T08:49:54.633470+00:00",
+        "last_seen": "2026-12-16T21:49:45.875869+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12852180"
       },
@@ -3374,6 +3414,15 @@
     "jobs": [
       {
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
+        "first_seen": "2026-12-16T21:49:54.640155+00:00",
+        "id": "012eeca95071126fea309aa5be2715942bf9a3f6bdfc39fc2ee299acacea6ff5",
+        "last_seen": "2026-12-16T21:49:54.640288+00:00",
+        "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
+        "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://apg-gov.gupy.io/jobs/12964494\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-12-16T21:49:54.640155+00:00\"}",
+        "status": "pending"
+      },
+      {
+        "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-11-07T06:12:05.014053+00:00",
         "id": "018174e841578622b70caacd7d178dbc7e551167abc03e1eaf98d304282e2d8e",
         "last_seen": "2026-11-07T06:12:05.014165+00:00",
@@ -3451,6 +3500,15 @@
         "last_seen": "2026-12-13T16:11:04.878240+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.linkedin.com/company/sonda/jobs\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-10-15T18:22:38.913484+00:00\"}",
+        "status": "pending"
+      },
+      {
+        "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
+        "first_seen": "2026-12-16T21:49:54.348535+00:00",
+        "id": "08e1a965ef21ad266553849d5b30a85d0abc5509d6dd70d9f10ebc70743b38a9",
+        "last_seen": "2026-12-16T21:49:54.348632+00:00",
+        "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
+        "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://apg-gov.gupy.io/jobs/12964533\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-12-16T21:49:54.348535+00:00\"}",
         "status": "pending"
       },
       {
@@ -3550,6 +3608,15 @@
         "last_seen": "2026-12-13T16:11:11.790005+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/12617054\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"found_at\": \"2026-11-02T06:23:46.719220+00:00\"}",
+        "status": "rejected"
+      },
+      {
+        "fingerprint": "c2e4f11c3ecec2368e4bf66c7c2255f90c30f64c223b8bcfd73bf375aa6d1f1a",
+        "first_seen": "2026-12-16T21:49:54.915445+00:00",
+        "id": "19f8e598c1b7101162c11fc623cd0f00f9342349a2858d58579791cf0889f503",
+        "last_seen": "2026-12-16T21:49:54.915536+00:00",
+        "reason": "Candidaturas encerradas na página oficial.",
+        "record": "{\"company\": \"APG GOV\", \"title\": \"Coordenação Administrativa | São José dos Pinhais - PR\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://apg-gov.gupy.io/jobs/12892268\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"apg-gov.gupy.io\", \"found_at\": \"2026-12-16T21:49:54.915445+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-16T21:49:54.914438+00:00\", \"description_hash\": \"af7cfe2ed1bb0d1ea469beae92d740bde329fdf1f023727fdfe97ea83cb11407\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -3688,6 +3755,15 @@
         "status": "pending"
       },
       {
+        "fingerprint": "4e41fc9bf2c4ac6564c62e3bcea252c0602520362f625ceb8a7a535c16f16c53",
+        "first_seen": "2026-12-16T21:49:55.472448+00:00",
+        "id": "2de1217129572c3fae81923caba32d57e60d628a73ec8c791705d9a75b956269",
+        "last_seen": "2026-12-16T21:49:55.472545+00:00",
+        "reason": "Candidaturas encerradas na página oficial.",
+        "record": "{\"company\": \"APG GOV\", \"title\": \"Profissional de Apoio Escolar | Curitiba\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://apg-gov.gupy.io/jobs/10670556\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"apg-gov.gupy.io\", \"found_at\": \"2026-12-16T21:49:55.472448+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-16T21:49:55.471787+00:00\", \"description_hash\": \"7ebcfb19ce6682f58ae67f67586ccc1d50f1229e5f66cb9891a12e5d9003e4ca\", \"description_reviewed\": true}",
+        "status": "rejected"
+      },
+      {
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-09-29T00:26:29.628074+00:00",
         "id": "2fa9d87c62c586114ca50f84bcde74c5d514c21a0964142ce03e273b110c06f0",
@@ -3775,6 +3851,15 @@
         "last_seen": "2026-12-13T01:18:08.062245+00:00",
         "reason": "Senioridade incompatível.",
         "record": "{\"company\": \"Cadastra\", \"title\": \"Analista de CRM Sênior (Marketing Cloud) | Porto Alegre ou São Paulo\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://cadastra.gupy.io/jobs/12878710\", \"status\": \"rejected\", \"reason\": \"Senioridade incompatível.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2027-01-07\", \"published\": \"2026-12-08\", \"source\": \"cadastra.gupy.io\", \"found_at\": \"2026-12-13T01:18:08.062175+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-13T01:18:08.061655+00:00\", \"description_hash\": \"34b8930e0cbc2808f8fcae8c0688e670ca5bccedd0752c5e2b79f7736f579b27\", \"description_reviewed\": true, \"deadline_iso\": \"2027-01-07\"}",
+        "status": "rejected"
+      },
+      {
+        "fingerprint": "76f1515f5b0b0f73cc62ff73e763e3bef67f3080415a4b4238b463153acea803",
+        "first_seen": "2026-12-16T21:49:55.203407+00:00",
+        "id": "37f66d0eb1dcd069399855132984712343e8ba02f9634019a3340303718cf322",
+        "last_seen": "2026-12-16T21:49:55.203497+00:00",
+        "reason": "Candidaturas encerradas na página oficial.",
+        "record": "{\"company\": \"APG GOV\", \"title\": \"Auxiliar Administrativo | Curitiba\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://apg-gov.gupy.io/jobs/10670487\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"apg-gov.gupy.io\", \"found_at\": \"2026-12-16T21:49:55.203407+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-16T21:49:55.202832+00:00\", \"description_hash\": \"4a4ba3316a9e7d1470056c7bae596e709f1bdb2e47696be8ae7f7f11db899496\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -3925,7 +4010,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-10-03T17:25:46.213472+00:00",
         "id": "44e1fc89fafa7a591d78c2344e6104093bcfa11a892de5555f2b8347c33d203e",
-        "last_seen": "2026-12-12T08:50:03.895699+00:00",
+        "last_seen": "2026-12-16T21:49:53.493137+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.linkedin.com/posts/future-women_dr-lisa-pryor-started-her-career-in-journalism-activity-7121012183693459457-qEsK\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-10-03T17:25:46.213472+00:00\"}",
         "status": "pending"
@@ -3970,7 +4055,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-11-14T23:10:43.532380+00:00",
         "id": "4753020804f637c1824e4a3a0f9c95f8ac643baaa09c538a240f8d62ff6449ad",
-        "last_seen": "2026-12-12T08:49:54.734775+00:00",
+        "last_seen": "2026-12-16T21:49:45.988940+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12852180\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-11-14T23:10:43.532380+00:00\"}",
         "status": "pending"
@@ -4150,7 +4235,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-11-27T15:15:24.599426+00:00",
         "id": "6071dd7efa7fca9df4144df313cd22a7f9a02d1e3e53ffd60ef9753c2bb96f0f",
-        "last_seen": "2026-12-12T08:50:00.980167+00:00",
+        "last_seen": "2026-12-16T21:49:50.757621+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.linkedin.com/company/stefanini-brasil\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-11-27T15:15:24.599426+00:00\"}",
         "status": "pending"
@@ -4204,7 +4289,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-10-03T17:25:46.606182+00:00",
         "id": "66f815933523b1920ef888d95309d0cccf51cded80c78237d73eb2bb34b06620",
-        "last_seen": "2026-12-12T08:50:04.129994+00:00",
+        "last_seen": "2026-12-16T21:49:53.864160+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-10-03T17:25:46.606182+00:00\"}",
         "status": "pending"
@@ -4375,7 +4460,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-10-14T07:46:14.955848+00:00",
         "id": "80bed0e246ec41aa5fcc7825d85c6d5b55f7092794c0d5eef1507fc73975967a",
-        "last_seen": "2026-12-12T08:49:56.288480+00:00",
+        "last_seen": "2026-12-16T21:49:47.589892+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12704676\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"found_at\": \"2026-10-14T07:46:14.955848+00:00\"}",
         "status": "rejected"
@@ -4420,7 +4505,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-11-27T15:15:23.546203+00:00",
         "id": "8c6896f52e251738980d49b2edef27748530821168359ab27a48db0473588b34",
-        "last_seen": "2026-12-12T08:50:00.378101+00:00",
+        "last_seen": "2026-12-16T21:49:50.120672+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.linkedin.com/company/stefanini\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-11-27T15:15:23.546203+00:00\"}",
         "status": "pending"
@@ -4438,9 +4523,9 @@
         "fingerprint": "ea2af608a9cb380c60d81bc95734a0962c66fdd58f07a15b3d4fc5eff8559d4e",
         "first_seen": "2026-11-14T23:10:43.958077+00:00",
         "id": "9205c94a5316edac030109619108d8c698efa76c27063ba9ad992db52b367b87",
-        "last_seen": "2026-12-12T08:49:54.884408+00:00",
+        "last_seen": "2026-12-16T21:49:46.140337+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Wyntech\", \"title\": \"APOIO DE LOGISTICA - TÉCNICO DE MANUTENÇÃO DE (TI) P/C11- TJMG\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12810910\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"wyntech.gupy.io\", \"found_at\": \"2026-11-14T23:10:43.958077+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-12T08:49:54.883773+00:00\", \"description_hash\": \"7bf352d3f9cbdea1551fad5516e5dce0eb8161390850f2e0c42a4619ac52be88\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Wyntech\", \"title\": \"APOIO DE LOGISTICA - TÉCNICO DE MANUTENÇÃO DE (TI) P/C11- TJMG\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12810910\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"wyntech.gupy.io\", \"found_at\": \"2026-11-14T23:10:43.958077+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-16T21:49:46.139723+00:00\", \"description_hash\": \"7bf352d3f9cbdea1551fad5516e5dce0eb8161390850f2e0c42a4619ac52be88\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -4456,9 +4541,9 @@
         "fingerprint": "e90edde75bf67ae7c69db34699e282d6e329877f8ee10b8c9c994893bc671be8",
         "first_seen": "2026-10-14T07:46:15.554503+00:00",
         "id": "951dac98607796bfc03ee1995d79d07b6a0b749cc185c75d4edba1814314a6e4",
-        "last_seen": "2026-12-12T08:49:59.463619+00:00",
+        "last_seen": "2026-12-16T21:49:48.946840+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Vem ser Teknisa! \", \"title\": \"Estagiário de Programação Full Stack [BH] \", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://teknisa.gupy.io/jobs/12645776\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"teknisa.gupy.io\", \"found_at\": \"2026-10-14T07:46:15.554503+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-12T08:49:59.462948+00:00\", \"description_hash\": \"750271f3df7b3ef0bd47110e16bb2ffff82628eec17e33a14d7f4a53581375cb\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Vem ser Teknisa! \", \"title\": \"Estagiário de Programação Full Stack [BH] \", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://teknisa.gupy.io/jobs/12645776\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"teknisa.gupy.io\", \"found_at\": \"2026-10-14T07:46:15.554503+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-16T21:49:48.946113+00:00\", \"description_hash\": \"750271f3df7b3ef0bd47110e16bb2ffff82628eec17e33a14d7f4a53581375cb\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -4543,12 +4628,21 @@
         "status": "pending"
       },
       {
+        "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
+        "first_seen": "2026-12-16T21:49:54.526443+00:00",
+        "id": "9fd14e21bc0d2d796b24b80522871ac7817354fff04967f26f0bf59838cc0600",
+        "last_seen": "2026-12-16T21:49:54.526536+00:00",
+        "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
+        "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://apg-gov.gupy.io/jobs/12964534\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-12-16T21:49:54.526443+00:00\"}",
+        "status": "pending"
+      },
+      {
         "fingerprint": "da60cc7108de26362c94f2bc5c0a4596317b0268941c6584e4a8ff4dd833bc7a",
         "first_seen": "2026-10-14T07:46:15.335000+00:00",
         "id": "a03ed16fed1bb68b8303215632104d8dd1ef7587607badb2cd74177e941e93fd",
-        "last_seen": "2026-12-12T08:49:59.292602+00:00",
+        "last_seen": "2026-12-16T21:49:48.412520+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Wyntech\", \"title\": \"ANALISTA DE SUPORTE (TI) PLENO P/C8- TJMG (MONTES CLAROS)\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12701666\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"wyntech.gupy.io\", \"found_at\": \"2026-10-14T07:46:15.335000+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-12T08:49:59.292009+00:00\", \"description_hash\": \"355c209453e69428ee3870bd4013ebd201433655644eaeb40dc2f805cf33e811\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Wyntech\", \"title\": \"ANALISTA DE SUPORTE (TI) PLENO P/C8- TJMG (MONTES CLAROS)\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12701666\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"wyntech.gupy.io\", \"found_at\": \"2026-10-14T07:46:15.335000+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-16T21:49:48.411899+00:00\", \"description_hash\": \"355c209453e69428ee3870bd4013ebd201433655644eaeb40dc2f805cf33e811\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -4564,9 +4658,9 @@
         "fingerprint": "1a4d40acc5f3a21ff39d512e3f9ae06a2d71ef212140d054cc667e82c6abd751",
         "first_seen": "2026-11-21T11:22:56.279702+00:00",
         "id": "a1621f84f1f71d1ff799f225ca28a5ee78297d42327011eaa6b56390db781a87",
-        "last_seen": "2026-12-12T08:49:53.916621+00:00",
+        "last_seen": "2026-12-16T21:49:45.083201+00:00",
         "reason": "Não há atividades de TI compatíveis comprovadas.",
-        "record": "{\"company\": \"Programa de Estágio - Santa Casa BH\", \"title\": \"Estágio Nível Médio - Técnico de Enfermagem - Posso Ajudar - Ambulatório De Terapia Antineoplasica Adulto\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/12871550\", \"status\": \"pending\", \"reason\": \"Não há atividades de TI compatíveis comprovadas.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Curso: Técnico em Enfermagem; Período(os): A partir do 1º módulo.\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2026-12-19\", \"published\": \"2026-11-19\", \"source\": \"programadeestagiosantacasabh.gupy.io\", \"found_at\": \"2026-11-21T11:22:56.279702+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-12T08:49:53.913041+00:00\", \"description_hash\": \"00d1e7cbee42c153c3d037a681709d41c905a8d923c72d6408d83c40cb8b932c\", \"description_reviewed\": true, \"deadline_iso\": \"2026-12-19\", \"kind\": \"internship\"}",
+        "record": "{\"company\": \"Programa de Estágio - Santa Casa BH\", \"title\": \"Estágio Nível Médio - Técnico de Enfermagem - Posso Ajudar - Ambulatório De Terapia Antineoplasica Adulto\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/12871550\", \"status\": \"pending\", \"reason\": \"Não há atividades de TI compatíveis comprovadas.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Curso: Técnico em Enfermagem; Período(os): A partir do 1º módulo.\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2026-12-19\", \"published\": \"2026-11-19\", \"source\": \"programadeestagiosantacasabh.gupy.io\", \"found_at\": \"2026-11-21T11:22:56.279702+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-16T21:49:45.079505+00:00\", \"description_hash\": \"00d1e7cbee42c153c3d037a681709d41c905a8d923c72d6408d83c40cb8b932c\", \"description_reviewed\": true, \"deadline_iso\": \"2026-12-19\", \"kind\": \"internship\"}",
         "status": "pending"
       },
       {
@@ -4604,6 +4698,15 @@
         "reason": "Candidaturas encerradas na página oficial.",
         "record": "{\"company\": \"Cadastra\", \"title\": \"Coordenador (a) de Criação\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://cadastra.gupy.io/jobs/12875251\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"cadastra.gupy.io\", \"found_at\": \"2026-11-15T22:57:07.829057+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-16T00:31:00.429870+00:00\", \"description_hash\": \"4566039455f5f303377835e420a8eabfd3ba5a0dfdd2e18b0a7f5a0929a922c0\", \"description_reviewed\": true}",
         "status": "rejected"
+      },
+      {
+        "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
+        "first_seen": "2026-12-16T21:49:54.177366+00:00",
+        "id": "a8767be76f698bf4f3727ee6332fe4640f8a848dc19223ef93043329d5883c13",
+        "last_seen": "2026-12-16T21:49:54.177459+00:00",
+        "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
+        "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://apg-gov.gupy.io/jobs/12964561\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-12-16T21:49:54.177366+00:00\"}",
+        "status": "pending"
       },
       {
         "fingerprint": "fd6f5f44548fafe1a35e23b36d53afc801767e3dc39093b4781600e5720114c0",
@@ -4786,12 +4889,21 @@
         "status": "rejected"
       },
       {
+        "fingerprint": "f23694d2c0bd8a58ec1aa45776c4a36a1f07f3e15c0f5fa684e4b855a3f6f61d",
+        "first_seen": "2026-12-16T21:49:54.774591+00:00",
+        "id": "c6f677a351a4f589910f1bab35c2618a0f72063b187dad80f8b57c35612263b3",
+        "last_seen": "2026-12-16T21:49:54.774682+00:00",
+        "reason": "Candidaturas encerradas na página oficial.",
+        "record": "{\"company\": \"APG GOV\", \"title\": \"Jovem Aprendiz | Escola Santo Agostinho | Curitiba - PR\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://apg-gov.gupy.io/jobs/12645831\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"apg-gov.gupy.io\", \"found_at\": \"2026-12-16T21:49:54.774591+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-16T21:49:54.774001+00:00\", \"description_hash\": \"c3d8048bb256dadc5521d815cae2a51e36821dccb6f84c4a552c25ac98fdbbad\", \"description_reviewed\": true}",
+        "status": "rejected"
+      },
+      {
         "fingerprint": "3ed64226f8f920db7b8e13aa89351c5d49c5e6c4cf9deacf71628876c5eb5224",
         "first_seen": "2026-12-12T08:49:56.511163+00:00",
         "id": "c83dc8fc1d27de690cadbae9484acd9765c88707c7b0d2e53091f685ad2a33be",
-        "last_seen": "2026-12-12T08:49:56.511254+00:00",
+        "last_seen": "2026-12-16T21:49:47.828954+00:00",
         "reason": "Senioridade incompatível.",
-        "record": "{\"company\": \"Cadastra\", \"title\": \"CRM Analyst Pleno - São Paulo e Porto Alegre \", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://cadastra.gupy.io/jobs/12998110\", \"status\": \"rejected\", \"reason\": \"Senioridade incompatível.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2027-01-07\", \"published\": \"2026-12-08\", \"source\": \"cadastra.gupy.io\", \"found_at\": \"2026-12-12T08:49:56.511163+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-12T08:49:56.510584+00:00\", \"description_hash\": \"a8b43405ae5164d64979f40d3df69cf3b9cb8941267268783559c1436d977699\", \"description_reviewed\": true, \"deadline_iso\": \"2027-01-07\"}",
+        "record": "{\"company\": \"Cadastra\", \"title\": \"CRM Analyst Pleno - São Paulo e Porto Alegre \", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://cadastra.gupy.io/jobs/12998110\", \"status\": \"rejected\", \"reason\": \"Senioridade incompatível.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2027-01-07\", \"published\": \"2026-12-08\", \"source\": \"cadastra.gupy.io\", \"found_at\": \"2026-12-12T08:49:56.511163+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-16T21:49:47.828303+00:00\", \"description_hash\": \"a8b43405ae5164d64979f40d3df69cf3b9cb8941267268783559c1436d977699\", \"description_reviewed\": true, \"deadline_iso\": \"2027-01-07\"}",
         "status": "rejected"
       },
       {
@@ -5047,6 +5159,15 @@
         "status": "rejected"
       },
       {
+        "fingerprint": "4b2b484eb93e89e6addf2d7402eadb34217f274f5fbbf83aabddca7a832c6d3a",
+        "first_seen": "2026-12-16T21:49:55.339144+00:00",
+        "id": "eaddb498b56daf1d306d8e04df06784e690b8f1b78bf8b431af50544dc2c0253",
+        "last_seen": "2026-12-16T21:49:55.339255+00:00",
+        "reason": "Candidaturas encerradas na página oficial.",
+        "record": "{\"company\": \"APG GOV\", \"title\": \"Coordenador Pedagógico | Guarapuava\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://apg-gov.gupy.io/jobs/10644975\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"apg-gov.gupy.io\", \"found_at\": \"2026-12-16T21:49:55.339144+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-16T21:49:55.338533+00:00\", \"description_hash\": \"743f825412578bcbb351963c23c220e59dd0bdf759ec134ec139a86da1b88b34\", \"description_reviewed\": true}",
+        "status": "rejected"
+      },
+      {
         "fingerprint": "e41ef015634fbd06610ad58b23a81e2c4e18ec6c0f7a74ade8018734df8efe35",
         "first_seen": "2026-09-29T00:26:31.945844+00:00",
         "id": "ebd899cf850d1abddc9604b1fbdb6c08fc1ecdf1a2f91e2d2bf7d0f72baa58ed",
@@ -5081,6 +5202,15 @@
         "reason": "Candidaturas encerradas na página oficial.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://teknisa.gupy.io/jobs/11851589\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"found_at\": \"2026-09-29T00:05:04.134526+00:00\"}",
         "status": "rejected"
+      },
+      {
+        "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
+        "first_seen": "2026-12-16T21:49:55.058673+00:00",
+        "id": "ee8bef290fe96c310e289546d35270e8ec9b52a92fb5fdc52ed478759884766a",
+        "last_seen": "2026-12-16T21:49:55.058766+00:00",
+        "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
+        "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://apg-gov.gupy.io/jobs/12964479\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-12-16T21:49:55.058673+00:00\"}",
+        "status": "pending"
       },
       {
         "fingerprint": "aca9f67341a4f1be34e397ec72e68a23430f28b24b0b375e26017512de7ad7e9",
@@ -5149,9 +5279,9 @@
         "fingerprint": "04237f994a224e5b2284f7bdd177b1793d43afd4fe6f18bcbbb47f12759d1552",
         "first_seen": "2026-10-14T07:46:15.148212+00:00",
         "id": "f797f41f561ebc1a2e0f0865ad35c4ee7132e3a93634500191b07c7b93162962",
-        "last_seen": "2026-12-12T08:49:56.411646+00:00",
+        "last_seen": "2026-12-16T21:49:47.706229+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Wyntech\", \"title\": \"ANALISTA DE SUPORTE (TI) PLENO P/C8- TJMG (BH-REGIÃO METROPOLITANA)\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12701552\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"wyntech.gupy.io\", \"found_at\": \"2026-10-14T07:46:15.148212+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-12T08:49:56.411083+00:00\", \"description_hash\": \"355c209453e69428ee3870bd4013ebd201433655644eaeb40dc2f805cf33e811\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Wyntech\", \"title\": \"ANALISTA DE SUPORTE (TI) PLENO P/C8- TJMG (BH-REGIÃO METROPOLITANA)\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12701552\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"wyntech.gupy.io\", \"found_at\": \"2026-10-14T07:46:15.148212+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-16T21:49:47.705675+00:00\", \"description_hash\": \"355c209453e69428ee3870bd4013ebd201433655644eaeb40dc2f805cf33e811\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -5257,7 +5387,7 @@
     "meta": [
       {
         "key": "query_cursor",
-        "value": "278"
+        "value": "294"
       }
     ],
     "runs": [
@@ -7428,6 +7558,14 @@
         "id": 271,
         "started": "2026-12-16T12:31:52.528358+00:00",
         "status": "ok"
+      },
+      {
+        "command": "cloud:live",
+        "detail": null,
+        "finished": null,
+        "id": 272,
+        "started": "2026-12-16T21:49:33.897595+00:00",
+        "status": "running"
       }
     ],
     "sent": [
