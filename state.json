@@ -7389,11 +7389,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"Analista Júnior TI Nova Lima MG\", \"Analista Júnior TI remoto Brasil\", \"Assistente de TI Belo Horizonte MG\", \"Assistente de TI Contagem MG\", \"Assistente de TI Nova Lima MG\", \"Assistente de TI remoto Brasil\", \"Técnico de Suporte Belo Horizonte MG\", \"Técnico de Suporte Contagem MG\", \"Técnico de Suporte Nova Lima MG\", \"Técnico de Suporte remoto Brasil\", \"Operador de NOC Belo Horizonte MG\", \"Operador de NOC Contagem MG\", \"Operador de NOC Nova Lima MG\", \"Operador de NOC remoto Brasil\", \"Suporte N1 Belo Horizonte MG\", \"Suporte N1 Contagem MG\"], \"errors\": 0, \"urls\": [], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 31, \"board_failures\": 0, \"fetched\": 28, \"fetch_errors\": 12, \"eligible\": 0, \"rejected\": 21, \"pending\": 7, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2026-12-16T00:31:05.568239+00:00",
         "id": 270,
         "started": "2026-12-16T00:30:38.868629+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
