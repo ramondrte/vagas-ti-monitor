@@ -7869,11 +7869,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"Estagiário Governança de TI Contagem MG\", \"Estagiário Governança de TI Nova Lima MG\", \"Estagiário Governança de TI remoto Brasil\", \"Estágio IT Governance Belo Horizonte MG\", \"Estágio IT Governance Contagem MG\", \"Estágio IT Governance Nova Lima MG\", \"Estágio IT Governance remoto Brasil\", \"IT Governance Intern Belo Horizonte MG\", \"IT Governance Intern Contagem MG\", \"IT Governance Intern Nova Lima MG\", \"IT Governance Intern remoto Brasil\", \"Estágio Gestão de TI Belo Horizonte MG\", \"Estágio Gestão de TI Contagem MG\", \"Estágio Gestão de TI Nova Lima MG\", \"Estágio Gestão de TI remoto Brasil\", \"Estágio Gestão de Serviços de TI Belo Horizonte MG\"], \"errors\": 0, \"urls\": [\"https://hospital-prontocardio.gupy.io\", \"https://hospital-prontocardio.gupy.io/candidates/jobs/12898366/apply\", \"https://hospital-prontocardio.gupy.io/candidates/signin\", \"https://hospital-prontocardio.gupy.io/job/eyJqb2JJZCI6MTE1Mzk3NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=\", \"https://hospital-prontocardio.gupy.io/job/eyJqb2JJZCI6MTI3MTI3MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=\", \"https://hospital-prontocardio.gupy.io/job/eyJqb2JJZCI6MTI4OTgzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=\", \"https://hospital-prontocardio.gupy.io/jobs/11532293\", \"https://hospital-prontocardio.gupy.io/jobs/12592396\", \"https://hospital-prontocardio.gupy.io/jobs/12868616\", \"https://hospital-prontocardio.gupy.io/jobs/12962313\"], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 30, \"board_failures\": 0, \"fetched\": 19, \"fetch_errors\": 21, \"eligible\": 0, \"rejected\": 8, \"pending\": 11, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2026-12-18T15:50:50.694069+00:00",
         "id": 279,
         "started": "2026-12-18T15:50:25.542614+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
