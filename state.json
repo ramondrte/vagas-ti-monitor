@@ -7929,11 +7929,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"Estágio Gestão de Serviços de TI Contagem MG\", \"Estágio Gestão de Serviços de TI Nova Lima MG\", \"Estágio Gestão de Serviços de TI remoto Brasil\", \"Estágio ITSM Belo Horizonte MG\", \"Estágio ITSM Contagem MG\", \"Estágio ITSM Nova Lima MG\", \"Estágio ITSM remoto Brasil\", \"ITSM Intern Belo Horizonte MG\", \"ITSM Intern Contagem MG\", \"ITSM Intern Nova Lima MG\", \"ITSM Intern remoto Brasil\", \"Estágio Processos de TI Belo Horizonte MG\", \"Estágio Processos de TI Contagem MG\", \"Estágio Processos de TI Nova Lima MG\", \"Estágio Processos de TI remoto Brasil\", \"Estágio Controles de TI Belo Horizonte MG\"], \"errors\": 0, \"urls\": [], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 30, \"board_failures\": 0, \"fetched\": 35, \"fetch_errors\": 5, \"eligible\": 0, \"rejected\": 24, \"pending\": 11, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2026-12-18T20:37:03.267143+00:00",
         "id": 280,
         "started": "2026-12-18T20:36:42.409399+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
