@@ -7781,11 +7781,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"TOTVS carreiras estágio TI governança infraestrutura suporte\", \"e-Core carreiras estágio TI governança infraestrutura suporte\", \"LUZA Group carreiras estágio TI governança infraestrutura suporte\", \"Wyntech carreiras estágio TI governança infraestrutura suporte\", \"Vivo carreiras estágio TI governança infraestrutura suporte\", \"TIM carreiras estágio TI governança infraestrutura suporte\", \"Accenture carreiras estágio TI governança infraestrutura suporte\", \"Deloitte carreiras estágio TI governança infraestrutura suporte\", \"EY carreiras estágio TI governança infraestrutura suporte\", \"KPMG carreiras estágio TI governança infraestrutura suporte\", \"PwC carreiras estágio TI governança infraestrutura suporte\", \"Estágio Governança de TI Belo Horizonte MG\", \"Estágio Governança de TI Contagem MG\", \"Estágio Governança de TI Nova Lima MG\", \"Estágio Governança de TI remoto Brasil\", \"Estagiário Governança de TI Belo Horizonte MG\"], \"errors\": 0, \"urls\": [\"https://www.linkedin.com/company/accenture\", \"https://www.linkedin.com/company/pwc\"], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 30, \"board_failures\": 0, \"fetched\": 27, \"fetch_errors\": 13, \"eligible\": 0, \"rejected\": 12, \"pending\": 15, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2026-12-18T08:28:14.466145+00:00",
         "id": 278,
         "started": "2026-12-18T08:27:40.711636+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
