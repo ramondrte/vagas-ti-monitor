@@ -8062,11 +8062,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"Estágio Controles de TI Contagem MG\", \"Estágio Controles de TI Nova Lima MG\", \"Estágio Controles de TI remoto Brasil\", \"Estágio Riscos de TI Belo Horizonte MG\", \"Estágio Riscos de TI Contagem MG\", \"Estágio Riscos de TI Nova Lima MG\", \"Estágio Riscos de TI remoto Brasil\", \"Estágio Compliance de TI Belo Horizonte MG\", \"Estágio Compliance de TI Contagem MG\", \"Estágio Compliance de TI Nova Lima MG\", \"Estágio Compliance de TI remoto Brasil\", \"Estágio Auditoria de TI Belo Horizonte MG\", \"Estágio Auditoria de TI Contagem MG\", \"Estágio Auditoria de TI Nova Lima MG\", \"Estágio Auditoria de TI remoto Brasil\", \"Estágio Gestão de Incidentes Belo Horizonte MG\"], \"errors\": 0, \"urls\": [], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 30, \"board_failures\": 0, \"fetched\": 30, \"fetch_errors\": 10, \"eligible\": 0, \"rejected\": 17, \"pending\": 13, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2026-12-19T00:40:30.664117+00:00",
         "id": 281,
         "started": "2026-12-19T00:40:02.181775+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
