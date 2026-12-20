@@ -8355,11 +8355,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"Monitoring Intern Contagem MG\", \"Monitoring Intern Nova Lima MG\", \"Monitoring Intern remoto Brasil\", \"Estágio Suporte de TI Belo Horizonte MG\", \"Estágio Suporte de TI Contagem MG\", \"Estágio Suporte de TI Nova Lima MG\", \"Estágio Suporte de TI remoto Brasil\", \"Estágio Suporte Técnico Belo Horizonte MG\", \"Estágio Suporte Técnico Contagem MG\", \"Estágio Suporte Técnico Nova Lima MG\", \"Estágio Suporte Técnico remoto Brasil\", \"Estagiário de Suporte Belo Horizonte MG\", \"Estagiário de Suporte Contagem MG\", \"Estagiário de Suporte Nova Lima MG\", \"Estagiário de Suporte remoto Brasil\", \"IT Support Intern Belo Horizonte MG\"], \"errors\": 0, \"urls\": [\"https://supertalentoseldorado.gupy.io/jobs/13043929\", \"https://supertalentoseldorado.gupy.io/jobs/13044082\", \"https://supertalentoseldorado.gupy.io/jobs/13044347\", \"https://supertalentoseldorado.gupy.io/jobs/13044424\", \"https://supertalentoseldorado.gupy.io/jobs/13047813\", \"https://supertalentoseldorado.gupy.io/jobs/13047929\", \"https://supertalentoseldorado.gupy.io/jobs/13056195\"], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 30, \"board_failures\": 0, \"fetched\": 25, \"fetch_errors\": 15, \"eligible\": 0, \"rejected\": 12, \"pending\": 13, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2026-12-20T08:22:04.718669+00:00",
         "id": 287,
         "started": "2026-12-20T08:21:38.474189+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
