@@ -8659,11 +8659,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"Suporte N1 Contagem MG\", \"Suporte N1 Nova Lima MG\", \"Suporte N1 remoto Brasil\", \"Suporte N2 Belo Horizonte MG\", \"Suporte N2 Contagem MG\", \"Suporte N2 Nova Lima MG\", \"Suporte N2 remoto Brasil\", \"Analista de Suporte Júnior Belo Horizonte MG\", \"Analista de Suporte Júnior Contagem MG\", \"Analista de Suporte Júnior Nova Lima MG\", \"Analista de Suporte Júnior remoto Brasil\", \"Analista de Infraestrutura Júnior Belo Horizonte MG\", \"Analista de Infraestrutura Júnior Contagem MG\", \"Analista de Infraestrutura Júnior Nova Lima MG\", \"Analista de Infraestrutura Júnior remoto Brasil\", \"Analista de Monitoramento Júnior Belo Horizonte MG\"], \"errors\": 0, \"urls\": [], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 31, \"board_failures\": 0, \"fetched\": 28, \"fetch_errors\": 12, \"eligible\": 0, \"rejected\": 13, \"pending\": 15, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2026-12-22T11:46:12.554620+00:00",
         "id": 295,
         "started": "2026-12-22T11:45:33.570243+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
