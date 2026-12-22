@@ -8625,11 +8625,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"Analista Júnior TI Contagem MG\", \"Analista Júnior TI Nova Lima MG\", \"Analista Júnior TI remoto Brasil\", \"Assistente de TI Belo Horizonte MG\", \"Assistente de TI Contagem MG\", \"Assistente de TI Nova Lima MG\", \"Assistente de TI remoto Brasil\", \"Técnico de Suporte Belo Horizonte MG\", \"Técnico de Suporte Contagem MG\", \"Técnico de Suporte Nova Lima MG\", \"Técnico de Suporte remoto Brasil\", \"Operador de NOC Belo Horizonte MG\", \"Operador de NOC Contagem MG\", \"Operador de NOC Nova Lima MG\", \"Operador de NOC remoto Brasil\", \"Suporte N1 Belo Horizonte MG\"], \"errors\": 0, \"urls\": [\"https://www.indeed.com\"], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 31, \"board_failures\": 0, \"fetched\": 33, \"fetch_errors\": 7, \"eligible\": 0, \"rejected\": 14, \"pending\": 19, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2026-12-22T03:58:23.205464+00:00",
         "id": 294,
         "started": "2026-12-22T03:57:54.715612+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
