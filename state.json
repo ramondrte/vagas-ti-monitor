@@ -1392,7 +1392,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-03T06:37:00.520355+00:00",
-        "last_seen": "2026-12-24T10:40:02.194226+00:00",
+        "last_seen": "2026-12-26T16:31:07.102082+00:00",
         "source": "Bing RSS: estágio tecnologia \"N2\" (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://au.linkedin.com/in/lisa-pryor-1612b7b5"
       },
@@ -1488,7 +1488,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-18T04:31:33.328082+00:00",
-        "last_seen": "2026-12-24T17:49:13.699574+00:00",
+        "last_seen": "2026-12-26T16:31:16.151969+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Bronson-Battle-Creek/Practice-Support-Assistant--Clinic-Receptionist----36-hrs-week---Bronson-Orthopedic-Specialists---Battle-Creek_JOB49779"
       },
@@ -1496,15 +1496,15 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-18T04:31:33.328054+00:00",
-        "last_seen": "2026-12-24T17:49:13.642318+00:00",
+        "last_seen": "2026-12-26T16:31:16.095034+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Bronson-Cancer-Center---Kalamazoo/Registered-Nurse-Chemotherapy-Infusion--Part-time--30-hours-per-pay-period----Monday-Friday--Bronson-Cancer-Center---Kalamazoo_JOB50784"
       },
       {
         "document": null,
-        "error": "HTTPError",
+        "error": null,
         "first_seen": "2026-11-18T04:31:33.327636+00:00",
-        "last_seen": "2026-12-24T10:40:04.894816+00:00",
+        "last_seen": "2026-12-26T16:31:09.942688+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Bronson-Healthcare-Group/Bronson-Methodist-Hospital-Patient-Representative-Full-Time_JOB51079"
       },
@@ -1512,7 +1512,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-18T04:31:33.328102+00:00",
-        "last_seen": "2026-12-24T17:49:13.767732+00:00",
+        "last_seen": "2026-12-26T16:31:16.220300+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Bronson-Methodist-Hospital/BMH-Diagnostic-Imaging-Technologist---Full-Time_JOB22377"
       },
@@ -1520,7 +1520,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-18T04:31:33.327917+00:00",
-        "last_seen": "2026-12-24T17:49:13.403264+00:00",
+        "last_seen": "2026-12-26T16:31:15.806077+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Bronson-Methodist-Hospital/Patient-Care-Assistant--Part-Time-Nights--60hrs---Pediatrics--Bronson-Methodist-Hospital--Kalamazoo_JOB51030"
       },
@@ -1528,7 +1528,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-18T04:31:33.327954+00:00",
-        "last_seen": "2026-12-24T17:49:13.498119+00:00",
+        "last_seen": "2026-12-26T16:31:15.868452+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Bronson-Methodist-Hospital/Registered-Nurse---PACU---Variable---72-hrs-pp---Bronson-Methodist-Hospital_JOB50982-2"
       },
@@ -1536,7 +1536,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-18T04:31:33.328010+00:00",
-        "last_seen": "2026-12-24T17:49:13.558028+00:00",
+        "last_seen": "2026-12-26T16:31:16.029437+00:00",
         "source": "Bing RSS: IT Governance Intern Belo Horizonte MG",
         "url": "https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Kalamazoo-252-E-Lovell-St---Bronson-Methodist-Hospital/Registered-Nurse---RN-----Labor---Delivery---Bronson-Methodist-Hospital---Full-time-12D_JOB50978-2"
       },
@@ -1560,7 +1560,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-03T06:37:00.520332+00:00",
-        "last_seen": "2026-12-24T10:39:58.710791+00:00",
+        "last_seen": "2026-12-26T16:31:03.965948+00:00",
         "source": "Bing RSS: estágio tecnologia \"N2\" (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://ca.linkedin.com/in/lisa-pryor-30067154"
       },
@@ -1792,7 +1792,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-08T16:51:59.509116+00:00",
-        "last_seen": "2026-12-24T10:40:04.409511+00:00",
+        "last_seen": "2026-12-26T16:31:09.441994+00:00",
         "source": "Listagem oficial https://cadastra.gupy.io/",
         "url": "https://cadastra.gupy.io/jobs/12998110"
       },
@@ -1896,7 +1896,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-18T15:50:25.653139+00:00",
-        "last_seen": "2026-12-24T10:39:58.045205+00:00",
+        "last_seen": "2026-12-26T16:31:03.449374+00:00",
         "source": "Bing RSS: Estagiário Governança de TI Contagem MG",
         "url": "https://hospital-prontocardio.gupy.io/job/eyJqb2JJZCI6MTE1Mzk3NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
       },
@@ -1912,7 +1912,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-18T15:50:25.653113+00:00",
-        "last_seen": "2026-12-24T10:39:57.504634+00:00",
+        "last_seen": "2026-12-26T16:31:02.874146+00:00",
         "source": "Bing RSS: Estagiário Governança de TI Contagem MG",
         "url": "https://hospital-prontocardio.gupy.io/job/eyJqb2JJZCI6MTI4OTgzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
       },
@@ -1936,7 +1936,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-18T15:50:25.653047+00:00",
-        "last_seen": "2026-12-24T10:39:57.271885+00:00",
+        "last_seen": "2026-12-26T16:31:02.316569+00:00",
         "source": "Bing RSS: Estagiário Governança de TI Contagem MG",
         "url": "https://hospital-prontocardio.gupy.io/jobs/12868616"
       },
@@ -2336,7 +2336,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-20T08:21:49.532863+00:00",
-        "last_seen": "2026-12-24T17:49:13.170888+00:00",
+        "last_seen": "2026-12-26T16:31:15.255221+00:00",
         "source": "Listagem oficial https://programadeestagiosantacasabh.gupy.io/",
         "url": "https://programadeestagiosantacasabh.gupy.io/jobs/11987449"
       },
@@ -2528,7 +2528,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-19T22:15:30.747044+00:00",
-        "last_seen": "2026-12-24T10:39:59.972137+00:00",
+        "last_seen": "2026-12-26T16:31:05.140430+00:00",
         "source": "Listagem oficial https://programadeestagiosantacasabh.gupy.io/",
         "url": "https://programadeestagiosantacasabh.gupy.io/jobs/12871550"
       },
@@ -2552,7 +2552,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-20T08:21:46.036729+00:00",
-        "last_seen": "2026-12-24T17:49:12.710382+00:00",
+        "last_seen": "2026-12-26T16:31:14.794992+00:00",
         "source": "Bing RSS: Estagiário de Suporte Belo Horizonte MG",
         "url": "https://supertalentoseldorado.gupy.io/jobs/13043929"
       },
@@ -2560,7 +2560,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-20T08:21:46.036690+00:00",
-        "last_seen": "2026-12-24T17:49:12.316526+00:00",
+        "last_seen": "2026-12-26T16:31:13.937283+00:00",
         "source": "Bing RSS: Estagiário de Suporte Belo Horizonte MG",
         "url": "https://supertalentoseldorado.gupy.io/jobs/13044082"
       },
@@ -2568,7 +2568,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-20T08:21:46.036380+00:00",
-        "last_seen": "2026-12-24T17:49:11.614721+00:00",
+        "last_seen": "2026-12-26T16:31:12.013421+00:00",
         "source": "Bing RSS: Estagiário de Suporte Belo Horizonte MG",
         "url": "https://supertalentoseldorado.gupy.io/jobs/13044347"
       },
@@ -2576,7 +2576,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-20T08:21:46.036666+00:00",
-        "last_seen": "2026-12-24T17:49:12.105295+00:00",
+        "last_seen": "2026-12-26T16:31:13.146154+00:00",
         "source": "Bing RSS: Estagiário de Suporte Belo Horizonte MG",
         "url": "https://supertalentoseldorado.gupy.io/jobs/13044424"
       },
@@ -2584,7 +2584,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-20T08:21:46.036631+00:00",
-        "last_seen": "2026-12-24T17:49:11.875201+00:00",
+        "last_seen": "2026-12-26T16:31:12.608007+00:00",
         "source": "Bing RSS: Estagiário de Suporte Belo Horizonte MG",
         "url": "https://supertalentoseldorado.gupy.io/jobs/13047813"
       },
@@ -2592,7 +2592,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-20T08:21:46.036749+00:00",
-        "last_seen": "2026-12-24T17:49:12.867418+00:00",
+        "last_seen": "2026-12-26T16:31:15.025184+00:00",
         "source": "Bing RSS: Estagiário de Suporte Belo Horizonte MG",
         "url": "https://supertalentoseldorado.gupy.io/jobs/13047929"
       },
@@ -2600,7 +2600,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-12-20T08:21:46.036710+00:00",
-        "last_seen": "2026-12-24T17:49:12.481472+00:00",
+        "last_seen": "2026-12-26T16:31:14.483559+00:00",
         "source": "Bing RSS: Estagiário de Suporte Belo Horizonte MG",
         "url": "https://supertalentoseldorado.gupy.io/jobs/13056195"
       },
@@ -2704,7 +2704,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-13T17:39:22.737510+00:00",
-        "last_seen": "2026-12-24T17:49:14.280651+00:00",
+        "last_seen": "2026-12-26T16:31:16.861008+00:00",
         "source": "Listagem oficial https://teknisa.gupy.io/",
         "url": "https://teknisa.gupy.io/jobs/12645776"
       },
@@ -2920,7 +2920,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-16T11:41:18.285847+00:00",
-        "last_seen": "2026-12-24T17:49:14.217366+00:00",
+        "last_seen": "2026-12-26T16:31:16.804130+00:00",
         "source": "Bing RSS: estágio tecnologia \"controles internos de TI\" (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://www.indeed.com/career-advice/pay-salary/salary-for-accounting-degree"
       },
@@ -2944,7 +2944,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-16T11:41:18.285592+00:00",
-        "last_seen": "2026-12-24T17:49:14.155586+00:00",
+        "last_seen": "2026-12-26T16:31:16.745826+00:00",
         "source": "Bing RSS: estágio tecnologia \"controles internos de TI\" (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://www.indeed.com/career/accountant/salaries/Seattle--WA"
       },
@@ -3056,7 +3056,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-07T01:38:07.159256+00:00",
-        "last_seen": "2026-12-24T10:39:59.315272+00:00",
+        "last_seen": "2026-12-26T16:31:04.539522+00:00",
         "source": "Bing RSS: IT Intern Belo Horizonte MG",
         "url": "https://www.indeed.com/q-Internship-jobs.html"
       },
@@ -3296,7 +3296,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-25T19:24:56.552770+00:00",
-        "last_seen": "2026-12-24T17:49:15.234509+00:00",
+        "last_seen": "2026-12-26T16:31:17.842181+00:00",
         "source": "Bing RSS: Stefanini carreiras estágio TI governança infraestrutura suporte",
         "url": "https://www.linkedin.com/company/stefanini"
       },
@@ -3304,7 +3304,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-25T19:24:56.553039+00:00",
-        "last_seen": "2026-12-24T17:49:15.859664+00:00",
+        "last_seen": "2026-12-26T16:31:18.459141+00:00",
         "source": "Bing RSS: Stefanini carreiras estágio TI governança infraestrutura suporte",
         "url": "https://www.linkedin.com/company/stefanini-brasil"
       },
@@ -3360,7 +3360,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-16T07:18:30.161740+00:00",
-        "last_seen": "2026-12-24T17:49:14.756205+00:00",
+        "last_seen": "2026-12-26T16:31:17.405889+00:00",
         "source": "Bing RSS: Estagiário de Infraestrutura Belo Horizonte MG",
         "url": "https://www.linkedin.com/in/carlo-longobardo-907a4195"
       },
@@ -3422,9 +3422,9 @@
       },
       {
         "document": null,
-        "error": null,
+        "error": "HTTPError",
         "first_seen": "2026-12-24T17:49:09.556039+00:00",
-        "last_seen": "2026-12-24T17:49:09.556054+00:00",
+        "last_seen": "2026-12-26T16:31:11.216047+00:00",
         "source": "Bing RSS: Estágio Gestão de TI remoto Brasil",
         "url": "https://www.linkedin.com/in/ronald-j-gardiner-1254907"
       },
@@ -3456,7 +3456,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-11-07T06:11:56.830128+00:00",
-        "last_seen": "2026-12-24T10:40:00.460635+00:00",
+        "last_seen": "2026-12-26T16:31:05.654085+00:00",
         "source": "Bing RSS: Estágio Help Desk Belo Horizonte MG",
         "url": "https://www.linkedin.com/in/yemisi-egbewole"
       },
@@ -3480,7 +3480,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-07T01:38:07.159468+00:00",
-        "last_seen": "2026-12-24T10:39:59.351130+00:00",
+        "last_seen": "2026-12-26T16:31:04.597306+00:00",
         "source": "Bing RSS: IT Intern Belo Horizonte MG",
         "url": "https://www.linkedin.com/jobs/internship-jobs"
       },
@@ -3526,9 +3526,9 @@
       },
       {
         "document": null,
-        "error": null,
+        "error": "HTTPError",
         "first_seen": "2026-12-24T17:49:09.556248+00:00",
-        "last_seen": "2026-12-24T17:49:09.556250+00:00",
+        "last_seen": "2026-12-26T16:31:11.896657+00:00",
         "source": "Bing RSS: Estágio Gestão de TI remoto Brasil",
         "url": "https://www.linkedin.com/jobs/rld-sustain-holdings-corporation-jobs"
       },
@@ -3608,7 +3608,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-03T06:37:00.520309+00:00",
-        "last_seen": "2026-12-24T10:39:58.272998+00:00",
+        "last_seen": "2026-12-26T16:31:03.676977+00:00",
         "source": "Bing RSS: estágio tecnologia \"N2\" (\"Belo Horizonte\" OR \"Contagem\" OR \"Nova Lima\" OR \"remoto\")",
         "url": "https://www.linkedin.com/pub/dir/Lisa/Pryor%20"
       },
@@ -3632,7 +3632,7 @@
         "document": null,
         "error": "HTTPError",
         "first_seen": "2026-10-13T17:39:20.896109+00:00",
-        "last_seen": "2026-12-24T10:40:02.800365+00:00",
+        "last_seen": "2026-12-26T16:31:08.026436+00:00",
         "source": "Bing RSS: Analista de Suporte Júnior Contagem MG",
         "url": "https://www.linkedin.com/school/belvedere-college-s-j-"
       },
@@ -3816,7 +3816,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-13T17:39:22.428455+00:00",
-        "last_seen": "2026-12-24T10:40:03.862068+00:00",
+        "last_seen": "2026-12-26T16:31:09.198279+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12701552"
       },
@@ -3824,7 +3824,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-13T17:39:22.428473+00:00",
-        "last_seen": "2026-12-24T17:49:13.897803+00:00",
+        "last_seen": "2026-12-26T16:31:16.286309+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12701666"
       },
@@ -3832,7 +3832,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-10-13T17:39:22.428257+00:00",
-        "last_seen": "2026-12-24T10:40:03.424765+00:00",
+        "last_seen": "2026-12-26T16:31:08.629120+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12704676"
       },
@@ -3888,7 +3888,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-07T06:11:59.519106+00:00",
-        "last_seen": "2026-12-24T10:40:01.680358+00:00",
+        "last_seen": "2026-12-26T16:31:06.559880+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12810910"
       },
@@ -3896,7 +3896,7 @@
         "document": null,
         "error": null,
         "first_seen": "2026-11-07T06:11:59.518655+00:00",
-        "last_seen": "2026-12-24T10:40:01.238404+00:00",
+        "last_seen": "2026-12-26T16:31:06.376402+00:00",
         "source": "Listagem oficial https://wyntech.gupy.io/",
         "url": "https://wyntech.gupy.io/jobs/12852180"
       },
@@ -4296,18 +4296,18 @@
         "fingerprint": "ae5c0d39f66fda15c57c1fd3cddd01154bed4105cedd6671e91908e365f73d49",
         "first_seen": "2026-12-22T03:58:18.920298+00:00",
         "id": "1391849b0396c826ddbc1a72433ecc35f5f0e2bcc1bba7445dd994b8388b88c4",
-        "last_seen": "2026-12-24T17:49:11.874161+00:00",
+        "last_seen": "2026-12-26T16:31:12.607157+00:00",
         "reason": "Não há atividades de TI compatíveis comprovadas.",
-        "record": "{\"company\": \"Programa Super Talentos 2027\", \"title\": \"Estagiário - Controle Florestal | Diretoria Florestal\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://supertalentoseldorado.gupy.io/jobs/13044347\", \"status\": \"pending\", \"reason\": \"Não há atividades de TI compatíveis comprovadas.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Ficou interessado? Espere aí, vamos detalhar um pouco o que você precisa ter para fazer parte do nosso time!; Estar cursando Ensino Superior (penúltimo ou ultimo ano), em Ciências Contábeis, Administração de Empresas, Sistemas de Informação, Engenharia Florestal, Engenharia de Produção ou áreas correlatas;; Conhecimento do Pacote Office (Excel, PowerPoint, Word e Outlook);; Conhecimento em Excel, incluindo fórmulas, organização de dados e tabelas dinâmicas;; Raciocínio lógico e capacidade analítica;; Organização, atenção aos detalhes e comprometimento com prazos;; Boa comunicação e habilidade para trabalhar em equipe;; Interesse em aprender sobre processos de controle, planejamento e gestão florestal;; Disponibilidade para estagiar presencialmente em Três Lagoas/MS.; Mas se tiver algo a mais, você fará a diferença!; Conhecimento em Power BI e ferramentas de análise e visualização de dados;; Conhecimento em Power Query e Excel intermediário ou avançado;; Conhecimento básico em banco de dados e linguagem SQL;; Conhecimento básico em sistemas integrados de gestão (ERP), preferencialmente SAP;; Noções de contabilidade, custos e planejamento orçamentário;; Conhecimento em processos e operações florestais;; Interesse em tecnologia, automação de processos e melhoria contínua.\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2027-05-03\", \"published\": \"2026-12-16\", \"source\": \"supertalentoseldorado.gupy.io\", \"found_at\": \"2026-12-22T03:58:18.920298+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-24T17:49:11.871035+00:00\", \"description_hash\": \"7b04175a06b343a410b333d96841bd77e1614bead62541979a78b25bb2f5801d\", \"description_reviewed\": true, \"deadline_iso\": \"2027-05-03\", \"kind\": \"internship\"}",
+        "record": "{\"company\": \"Programa Super Talentos 2027\", \"title\": \"Estagiário - Controle Florestal | Diretoria Florestal\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://supertalentoseldorado.gupy.io/jobs/13044347\", \"status\": \"pending\", \"reason\": \"Não há atividades de TI compatíveis comprovadas.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Ficou interessado? Espere aí, vamos detalhar um pouco o que você precisa ter para fazer parte do nosso time!; Estar cursando Ensino Superior (penúltimo ou ultimo ano), em Ciências Contábeis, Administração de Empresas, Sistemas de Informação, Engenharia Florestal, Engenharia de Produção ou áreas correlatas;; Conhecimento do Pacote Office (Excel, PowerPoint, Word e Outlook);; Conhecimento em Excel, incluindo fórmulas, organização de dados e tabelas dinâmicas;; Raciocínio lógico e capacidade analítica;; Organização, atenção aos detalhes e comprometimento com prazos;; Boa comunicação e habilidade para trabalhar em equipe;; Interesse em aprender sobre processos de controle, planejamento e gestão florestal;; Disponibilidade para estagiar presencialmente em Três Lagoas/MS.; Mas se tiver algo a mais, você fará a diferença!; Conhecimento em Power BI e ferramentas de análise e visualização de dados;; Conhecimento em Power Query e Excel intermediário ou avançado;; Conhecimento básico em banco de dados e linguagem SQL;; Conhecimento básico em sistemas integrados de gestão (ERP), preferencialmente SAP;; Noções de contabilidade, custos e planejamento orçamentário;; Conhecimento em processos e operações florestais;; Interesse em tecnologia, automação de processos e melhoria contínua.\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2027-05-03\", \"published\": \"2026-12-16\", \"source\": \"supertalentoseldorado.gupy.io\", \"found_at\": \"2026-12-22T03:58:18.920298+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-26T16:31:12.603948+00:00\", \"description_hash\": \"7b04175a06b343a410b333d96841bd77e1614bead62541979a78b25bb2f5801d\", \"description_reviewed\": true, \"deadline_iso\": \"2027-05-03\", \"kind\": \"internship\"}",
         "status": "pending"
       },
       {
         "fingerprint": "6f6f897463071b4871adc6c76987e345ad8a5cf3156bf400497e6e8118b91275",
         "first_seen": "2026-12-20T01:59:32.679461+00:00",
         "id": "13d19f4aa12d63ed1320f8e9a7e1cfcd3e63e9d848fbb847c9a57412355683b9",
-        "last_seen": "2026-12-24T10:39:58.272555+00:00",
+        "last_seen": "2026-12-26T16:31:03.676157+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Hospital Prontocardio \", \"title\": \"RECEPCIONISTA\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://hospital-prontocardio.gupy.io/job/eyJqb2JJZCI6MTE1Mzk3NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"hospital-prontocardio.gupy.io\", \"found_at\": \"2026-12-20T01:59:32.679461+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-24T10:39:58.272238+00:00\", \"description_hash\": \"d69bfa5d1c5b897becfeba9713fed14b0efffb794f26b83ea7642185a95bcac1\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Hospital Prontocardio \", \"title\": \"RECEPCIONISTA\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://hospital-prontocardio.gupy.io/job/eyJqb2JJZCI6MTE1Mzk3NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"hospital-prontocardio.gupy.io\", \"found_at\": \"2026-12-20T01:59:32.679461+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-26T16:31:03.675666+00:00\", \"description_hash\": \"d69bfa5d1c5b897becfeba9713fed14b0efffb794f26b83ea7642185a95bcac1\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -4449,9 +4449,9 @@
         "fingerprint": "532381902c8ac0836830d8bf62ec00b06b887e18855e6369c46a71a5cf4bf0dc",
         "first_seen": "2026-12-22T03:58:19.155149+00:00",
         "id": "22af8745112c56d21c02bbe63cbe37e5679e419ec03fa648855b4669a4cd40b5",
-        "last_seen": "2026-12-24T17:49:12.104245+00:00",
+        "last_seen": "2026-12-26T16:31:13.145323+00:00",
         "reason": "Não há atividades de TI compatíveis comprovadas.",
-        "record": "{\"company\": \"Programa Super Talentos 2027\", \"title\": \"Estagiário - Suprimentos | Diretoria Industrial\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://supertalentoseldorado.gupy.io/jobs/13047813\", \"status\": \"pending\", \"reason\": \"Não há atividades de TI compatíveis comprovadas.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Ficou interessado? Espere aí, vamos detalhar um pouco o que você precisa ter para fazer parte do nosso time!; Estar cursando Ensino Superior (penúltimo ou ultimo ano) em Administração, Engenharia, Economia, Ciências Contábeis ou áreas correlatas;; Conhecimento básico do Pacote Office, conhecimento intermediário de Excel;; Conhecimento das rotinas administrativas;; Disponibilidade para residir em Três Lagoas/MS.; Perfil comportamental:; Perfil analítico, proativo e com iniciativa para propor melhorias;; Curiosidade e iniciativa;; Relacionamento interpessoal, senso de organizado e priorização;; Capacidade de comunicação;; Comprometimento, trabalho em Equipe, Organização e resiliência/adaptação.,; Boa comunicação verbal e escrita;; Organização, comprometimento e atenção aos detalhes.; Facilidade para trabalhar em equipe e disposição para aprender.; Mas se tiver algo a mais, você fará a diferença!; Familiaridade com Power BI e ferramentas de análise de dados.; Noções de sistemas ERP, preferencialmente SAP; Interesse em desenvolver conhecimentos em gestão de fornecedores, indicadores e processos de Suprimentos.\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2027-05-03\", \"published\": \"2026-12-17\", \"source\": \"supertalentoseldorado.gupy.io\", \"found_at\": \"2026-12-22T03:58:19.155149+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-24T17:49:12.103219+00:00\", \"description_hash\": \"d2157cc0b1dc23280f7279c3c91fd479be7756f66f9c31bbca860f878b7e376e\", \"description_reviewed\": true, \"deadline_iso\": \"2027-05-03\", \"kind\": \"internship\"}",
+        "record": "{\"company\": \"Programa Super Talentos 2027\", \"title\": \"Estagiário - Suprimentos | Diretoria Industrial\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://supertalentoseldorado.gupy.io/jobs/13047813\", \"status\": \"pending\", \"reason\": \"Não há atividades de TI compatíveis comprovadas.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Ficou interessado? Espere aí, vamos detalhar um pouco o que você precisa ter para fazer parte do nosso time!; Estar cursando Ensino Superior (penúltimo ou ultimo ano) em Administração, Engenharia, Economia, Ciências Contábeis ou áreas correlatas;; Conhecimento básico do Pacote Office, conhecimento intermediário de Excel;; Conhecimento das rotinas administrativas;; Disponibilidade para residir em Três Lagoas/MS.; Perfil comportamental:; Perfil analítico, proativo e com iniciativa para propor melhorias;; Curiosidade e iniciativa;; Relacionamento interpessoal, senso de organizado e priorização;; Capacidade de comunicação;; Comprometimento, trabalho em Equipe, Organização e resiliência/adaptação.,; Boa comunicação verbal e escrita;; Organização, comprometimento e atenção aos detalhes.; Facilidade para trabalhar em equipe e disposição para aprender.; Mas se tiver algo a mais, você fará a diferença!; Familiaridade com Power BI e ferramentas de análise de dados.; Noções de sistemas ERP, preferencialmente SAP; Interesse em desenvolver conhecimentos em gestão de fornecedores, indicadores e processos de Suprimentos.\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2027-05-03\", \"published\": \"2026-12-17\", \"source\": \"supertalentoseldorado.gupy.io\", \"found_at\": \"2026-12-22T03:58:19.155149+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-26T16:31:13.144119+00:00\", \"description_hash\": \"d2157cc0b1dc23280f7279c3c91fd479be7756f66f9c31bbca860f878b7e376e\", \"description_reviewed\": true, \"deadline_iso\": \"2027-05-03\", \"kind\": \"internship\"}",
         "status": "pending"
       },
       {
@@ -4476,9 +4476,9 @@
         "fingerprint": "ecd01686c242a34598be3b8cb5424e34bbe2984d1ad1926fb36056e0c3744dfa",
         "first_seen": "2026-12-20T01:59:32.126088+00:00",
         "id": "23a322bd1835cf14436c0be0c95812bec005054c4bd96399e3b98a854b52b30b",
-        "last_seen": "2026-12-24T10:39:57.504174+00:00",
+        "last_seen": "2026-12-26T16:31:02.873261+00:00",
         "reason": "Nível de entrada não comprovado.",
-        "record": "{\"company\": \"Hospital Prontocardio \", \"title\": \"AUXILIAR DE COZINHA\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://hospital-prontocardio.gupy.io/jobs/12868616\", \"status\": \"pending\", \"reason\": \"Nível de entrada não comprovado.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2027-01-20\", \"published\": \"2026-11-10\", \"source\": \"hospital-prontocardio.gupy.io\", \"found_at\": \"2026-12-20T01:59:32.126088+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-24T10:39:57.503793+00:00\", \"description_hash\": \"d1c7168e15b0f84e81e617d1c625b4227eaa986a578e95fc8e41085672c6cc0f\", \"description_reviewed\": true, \"deadline_iso\": \"2027-01-20\"}",
+        "record": "{\"company\": \"Hospital Prontocardio \", \"title\": \"AUXILIAR DE COZINHA\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://hospital-prontocardio.gupy.io/jobs/12868616\", \"status\": \"pending\", \"reason\": \"Nível de entrada não comprovado.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2027-01-20\", \"published\": \"2026-11-10\", \"source\": \"hospital-prontocardio.gupy.io\", \"found_at\": \"2026-12-20T01:59:32.126088+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-26T16:31:02.872185+00:00\", \"description_hash\": \"d1c7168e15b0f84e81e617d1c625b4227eaa986a578e95fc8e41085672c6cc0f\", \"description_reviewed\": true, \"deadline_iso\": \"2027-01-20\"}",
         "status": "pending"
       },
       {
@@ -4908,7 +4908,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-11-14T23:10:43.532380+00:00",
         "id": "4753020804f637c1824e4a3a0f9c95f8ac643baaa09c538a240f8d62ff6449ad",
-        "last_seen": "2026-12-24T10:40:01.679920+00:00",
+        "last_seen": "2026-12-26T16:31:06.559164+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12852180\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-11-14T23:10:43.532380+00:00\"}",
         "status": "pending"
@@ -4989,7 +4989,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-12-22T11:45:46.827036+00:00",
         "id": "50cd9f2a9954fa4bd1319c4ede4f900a9432da95a8eb4277de8d0b181426b90d",
-        "last_seen": "2026-12-24T17:49:13.161371+00:00",
+        "last_seen": "2026-12-26T16:31:15.254454+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://supertalentoseldorado.gupy.io/jobs/13047929\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-12-22T11:45:46.827036+00:00\"}",
         "status": "pending"
@@ -5142,7 +5142,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-12-22T03:58:19.398446+00:00",
         "id": "5fa461b1b033aba6ba922a40afb1453d2731f0c8b3232b219ef3100b769a19f2",
-        "last_seen": "2026-12-24T17:49:12.315640+00:00",
+        "last_seen": "2026-12-26T16:31:13.936599+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://supertalentoseldorado.gupy.io/jobs/13044424\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-12-22T03:58:19.398446+00:00\"}",
         "status": "pending"
@@ -5169,7 +5169,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-11-27T15:15:24.599426+00:00",
         "id": "6071dd7efa7fca9df4144df313cd22a7f9a02d1e3e53ffd60ef9753c2bb96f0f",
-        "last_seen": "2026-12-24T17:49:16.457172+00:00",
+        "last_seen": "2026-12-26T16:31:19.101033+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.linkedin.com/company/stefanini-brasil\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-11-27T15:15:24.599426+00:00\"}",
         "status": "pending"
@@ -5502,7 +5502,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-10-14T07:46:14.955848+00:00",
         "id": "80bed0e246ec41aa5fcc7825d85c6d5b55f7092794c0d5eef1507fc73975967a",
-        "last_seen": "2026-12-24T10:40:03.861600+00:00",
+        "last_seen": "2026-12-26T16:31:09.197296+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12704676\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"found_at\": \"2026-10-14T07:46:14.955848+00:00\"}",
         "status": "rejected"
@@ -5511,7 +5511,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-12-22T03:58:19.542182+00:00",
         "id": "8217cd9c6992fda18f72c4d18449ebf746d13726bdcde17c6c3b0942464d37ec",
-        "last_seen": "2026-12-24T17:49:12.480529+00:00",
+        "last_seen": "2026-12-26T16:31:14.482718+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://supertalentoseldorado.gupy.io/jobs/13044082\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-12-22T03:58:19.542182+00:00\"}",
         "status": "pending"
@@ -5556,7 +5556,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-11-27T15:15:23.546203+00:00",
         "id": "8c6896f52e251738980d49b2edef27748530821168359ab27a48db0473588b34",
-        "last_seen": "2026-12-24T17:49:15.858775+00:00",
+        "last_seen": "2026-12-26T16:31:18.458421+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.linkedin.com/company/stefanini\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-11-27T15:15:23.546203+00:00\"}",
         "status": "pending"
@@ -5565,9 +5565,9 @@
         "fingerprint": "a71ad44d0800f2160fb2f9567b9c979a8faaa31810aebea70e8a49b77e6b0d36",
         "first_seen": "2026-12-20T01:59:32.422121+00:00",
         "id": "8c6f26ccbac7e519867998928b68ff4bf63696bb5d2170e4f2b4cd12a83ece3b",
-        "last_seen": "2026-12-24T10:39:58.044719+00:00",
+        "last_seen": "2026-12-26T16:31:03.448498+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Hospital Prontocardio \", \"title\": \"AUXILIAR DE ALMOXARIFADO\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://hospital-prontocardio.gupy.io/job/eyJqb2JJZCI6MTI4OTgzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"hospital-prontocardio.gupy.io\", \"found_at\": \"2026-12-20T01:59:32.422121+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-24T10:39:58.044354+00:00\", \"description_hash\": \"bc9345c73514d2d19cb43624a07f1ea664e9c21aed21968858ce43abd5d55bb2\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Hospital Prontocardio \", \"title\": \"AUXILIAR DE ALMOXARIFADO\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://hospital-prontocardio.gupy.io/job/eyJqb2JJZCI6MTI4OTgzNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"hospital-prontocardio.gupy.io\", \"found_at\": \"2026-12-20T01:59:32.422121+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-26T16:31:03.447980+00:00\", \"description_hash\": \"bc9345c73514d2d19cb43624a07f1ea664e9c21aed21968858ce43abd5d55bb2\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -5583,9 +5583,9 @@
         "fingerprint": "ea2af608a9cb380c60d81bc95734a0962c66fdd58f07a15b3d4fc5eff8559d4e",
         "first_seen": "2026-11-14T23:10:43.958077+00:00",
         "id": "9205c94a5316edac030109619108d8c698efa76c27063ba9ad992db52b367b87",
-        "last_seen": "2026-12-24T10:40:02.193757+00:00",
+        "last_seen": "2026-12-26T16:31:07.101267+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Wyntech\", \"title\": \"APOIO DE LOGISTICA - TÉCNICO DE MANUTENÇÃO DE (TI) P/C11- TJMG\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12810910\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"wyntech.gupy.io\", \"found_at\": \"2026-11-14T23:10:43.958077+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-24T10:40:02.193348+00:00\", \"description_hash\": \"7bf352d3f9cbdea1551fad5516e5dce0eb8161390850f2e0c42a4619ac52be88\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Wyntech\", \"title\": \"APOIO DE LOGISTICA - TÉCNICO DE MANUTENÇÃO DE (TI) P/C11- TJMG\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12810910\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"wyntech.gupy.io\", \"found_at\": \"2026-11-14T23:10:43.958077+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-26T16:31:07.100676+00:00\", \"description_hash\": \"7bf352d3f9cbdea1551fad5516e5dce0eb8161390850f2e0c42a4619ac52be88\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -5601,9 +5601,9 @@
         "fingerprint": "e90edde75bf67ae7c69db34699e282d6e329877f8ee10b8c9c994893bc671be8",
         "first_seen": "2026-10-14T07:46:15.554503+00:00",
         "id": "951dac98607796bfc03ee1995d79d07b6a0b749cc185c75d4edba1814314a6e4",
-        "last_seen": "2026-12-24T17:49:14.755274+00:00",
+        "last_seen": "2026-12-26T16:31:17.405112+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Vem ser Teknisa! \", \"title\": \"Estagiário de Programação Full Stack [BH] \", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://teknisa.gupy.io/jobs/12645776\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"teknisa.gupy.io\", \"found_at\": \"2026-10-14T07:46:15.554503+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-24T17:49:14.754738+00:00\", \"description_hash\": \"750271f3df7b3ef0bd47110e16bb2ffff82628eec17e33a14d7f4a53581375cb\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Vem ser Teknisa! \", \"title\": \"Estagiário de Programação Full Stack [BH] \", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://teknisa.gupy.io/jobs/12645776\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"teknisa.gupy.io\", \"found_at\": \"2026-10-14T07:46:15.554503+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-26T16:31:17.404441+00:00\", \"description_hash\": \"750271f3df7b3ef0bd47110e16bb2ffff82628eec17e33a14d7f4a53581375cb\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -5646,7 +5646,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-12-22T03:58:19.751155+00:00",
         "id": "9cba4de906dd839cb368f9484f249c63e98ce76773e495f51808c907394ddfa1",
-        "last_seen": "2026-12-24T17:49:12.709380+00:00",
+        "last_seen": "2026-12-26T16:31:14.794212+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://supertalentoseldorado.gupy.io/jobs/13056195\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-12-22T03:58:19.751155+00:00\"}",
         "status": "pending"
@@ -5682,9 +5682,9 @@
         "fingerprint": "2287d42acb2c2c52d470f8d22892cc59a3f2984cc7199bebc5793202e84a3c66",
         "first_seen": "2026-12-22T03:58:20.048006+00:00",
         "id": "9dfa98e9d6fc49a21dab01d97e8bd3e2b06099db8f1c16b198d15e303ad251fe",
-        "last_seen": "2026-12-24T17:49:12.866509+00:00",
+        "last_seen": "2026-12-26T16:31:15.024354+00:00",
         "reason": "Não há atividades de TI compatíveis comprovadas.",
-        "record": "{\"company\": \"Programa Super Talentos 2027\", \"title\": \"Estagiário - Pesquisa e Nutrição | Diretoria Florestal\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://supertalentoseldorado.gupy.io/jobs/13043929\", \"status\": \"pending\", \"reason\": \"Não há atividades de TI compatíveis comprovadas.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Ficou interessado? Espere aí, vamos detalhar um pouco o que você precisa ter para fazer parte do nosso time!; Estar Cursando Ensino Superior (penúltimo ou ultimo ano) em Engenharia Florestal, Agronomia, Biologia ou áreas correlatas;; Conhecimento em Word, PowerPoint e Excel, nível intermediário;; Disponibilidade para trabalhar em Andradina/SP.; Mas se tiver algo a mais, você fará a diferença!; Experiência prévia em atividades similares ou conhecimentos básicos em produção de mudas, jardinagem, horticultura ou florestas;; Conhecimento básico em manejo de pragas e irrigação;; Cursos na área de viveiros ou manejo florestal.\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2027-05-03\", \"published\": \"2026-12-16\", \"source\": \"supertalentoseldorado.gupy.io\", \"found_at\": \"2026-12-22T03:58:20.048006+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-24T17:49:12.865768+00:00\", \"description_hash\": \"bb3707d6e52ab65c0c31f9d7f0bbc798e629a0f7a8e3e0dda103eb6932b61924\", \"description_reviewed\": true, \"deadline_iso\": \"2027-05-03\", \"kind\": \"internship\"}",
+        "record": "{\"company\": \"Programa Super Talentos 2027\", \"title\": \"Estagiário - Pesquisa e Nutrição | Diretoria Florestal\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://supertalentoseldorado.gupy.io/jobs/13043929\", \"status\": \"pending\", \"reason\": \"Não há atividades de TI compatíveis comprovadas.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Ficou interessado? Espere aí, vamos detalhar um pouco o que você precisa ter para fazer parte do nosso time!; Estar Cursando Ensino Superior (penúltimo ou ultimo ano) em Engenharia Florestal, Agronomia, Biologia ou áreas correlatas;; Conhecimento em Word, PowerPoint e Excel, nível intermediário;; Disponibilidade para trabalhar em Andradina/SP.; Mas se tiver algo a mais, você fará a diferença!; Experiência prévia em atividades similares ou conhecimentos básicos em produção de mudas, jardinagem, horticultura ou florestas;; Conhecimento básico em manejo de pragas e irrigação;; Cursos na área de viveiros ou manejo florestal.\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2027-05-03\", \"published\": \"2026-12-16\", \"source\": \"supertalentoseldorado.gupy.io\", \"found_at\": \"2026-12-22T03:58:20.048006+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-26T16:31:15.023285+00:00\", \"description_hash\": \"bb3707d6e52ab65c0c31f9d7f0bbc798e629a0f7a8e3e0dda103eb6932b61924\", \"description_reviewed\": true, \"deadline_iso\": \"2027-05-03\", \"kind\": \"internship\"}",
         "status": "pending"
       },
       {
@@ -5700,7 +5700,7 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-10-07T16:37:50.548523+00:00",
         "id": "9ed064d650d4b11b6690fdc33b0d435eab9aee20156535516fa5bb693491ae90",
-        "last_seen": "2026-12-24T10:39:59.971689+00:00",
+        "last_seen": "2026-12-26T16:31:05.139730+00:00",
         "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://www.linkedin.com/jobs/internship-jobs\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-10-07T16:37:50.548523+00:00\"}",
         "status": "pending"
@@ -5718,9 +5718,9 @@
         "fingerprint": "da60cc7108de26362c94f2bc5c0a4596317b0268941c6584e4a8ff4dd833bc7a",
         "first_seen": "2026-10-14T07:46:15.335000+00:00",
         "id": "a03ed16fed1bb68b8303215632104d8dd1ef7587607badb2cd74177e941e93fd",
-        "last_seen": "2026-12-24T17:49:14.154578+00:00",
+        "last_seen": "2026-12-26T16:31:16.745043+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Wyntech\", \"title\": \"ANALISTA DE SUPORTE (TI) PLENO P/C8- TJMG (MONTES CLAROS)\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12701666\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"wyntech.gupy.io\", \"found_at\": \"2026-10-14T07:46:15.335000+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-24T17:49:14.154143+00:00\", \"description_hash\": \"355c209453e69428ee3870bd4013ebd201433655644eaeb40dc2f805cf33e811\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Wyntech\", \"title\": \"ANALISTA DE SUPORTE (TI) PLENO P/C8- TJMG (MONTES CLAROS)\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12701666\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"wyntech.gupy.io\", \"found_at\": \"2026-10-14T07:46:15.335000+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-26T16:31:16.744497+00:00\", \"description_hash\": \"355c209453e69428ee3870bd4013ebd201433655644eaeb40dc2f805cf33e811\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -5736,9 +5736,9 @@
         "fingerprint": "6acf3e589194509768840df6c5599a9faaf370fdddaf49cc89cd0dcddda9047a",
         "first_seen": "2026-11-21T11:22:56.279702+00:00",
         "id": "a1621f84f1f71d1ff799f225ca28a5ee78297d42327011eaa6b56390db781a87",
-        "last_seen": "2026-12-24T10:40:00.460182+00:00",
+        "last_seen": "2026-12-26T16:31:05.653013+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Programa de Estágio - Santa Casa BH\", \"title\": \"Estágio Nível Médio - Técnico de Enfermagem - Posso Ajudar - Ambulatório De Terapia Antineoplasica Adulto\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/12871550\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"programadeestagiosantacasabh.gupy.io\", \"found_at\": \"2026-11-21T11:22:56.279702+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-24T10:40:00.459790+00:00\", \"description_hash\": \"00d1e7cbee42c153c3d037a681709d41c905a8d923c72d6408d83c40cb8b932c\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Programa de Estágio - Santa Casa BH\", \"title\": \"Estágio Nível Médio - Técnico de Enfermagem - Posso Ajudar - Ambulatório De Terapia Antineoplasica Adulto\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/12871550\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"programadeestagiosantacasabh.gupy.io\", \"found_at\": \"2026-11-21T11:22:56.279702+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-26T16:31:05.652320+00:00\", \"description_hash\": \"00d1e7cbee42c153c3d037a681709d41c905a8d923c72d6408d83c40cb8b932c\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -6015,9 +6015,9 @@
         "fingerprint": "3ed64226f8f920db7b8e13aa89351c5d49c5e6c4cf9deacf71628876c5eb5224",
         "first_seen": "2026-12-12T08:49:56.511163+00:00",
         "id": "c83dc8fc1d27de690cadbae9484acd9765c88707c7b0d2e53091f685ad2a33be",
-        "last_seen": "2026-12-24T10:40:04.894369+00:00",
+        "last_seen": "2026-12-26T16:31:09.941593+00:00",
         "reason": "Senioridade incompatível.",
-        "record": "{\"company\": \"Cadastra\", \"title\": \"CRM Analyst Pleno - São Paulo e Porto Alegre \", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://cadastra.gupy.io/jobs/12998110\", \"status\": \"rejected\", \"reason\": \"Senioridade incompatível.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2027-01-07\", \"published\": \"2026-12-08\", \"source\": \"cadastra.gupy.io\", \"found_at\": \"2026-12-12T08:49:56.511163+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-24T10:40:04.893904+00:00\", \"description_hash\": \"a8b43405ae5164d64979f40d3df69cf3b9cb8941267268783559c1436d977699\", \"description_reviewed\": true, \"deadline_iso\": \"2027-01-07\"}",
+        "record": "{\"company\": \"Cadastra\", \"title\": \"CRM Analyst Pleno - São Paulo e Porto Alegre \", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://cadastra.gupy.io/jobs/12998110\", \"status\": \"rejected\", \"reason\": \"Senioridade incompatível.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"2027-01-07\", \"published\": \"2026-12-08\", \"source\": \"cadastra.gupy.io\", \"found_at\": \"2026-12-12T08:49:56.511163+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-26T16:31:09.940437+00:00\", \"description_hash\": \"a8b43405ae5164d64979f40d3df69cf3b9cb8941267268783559c1436d977699\", \"description_reviewed\": true, \"deadline_iso\": \"2027-01-07\"}",
         "status": "rejected"
       },
       {
@@ -6213,9 +6213,9 @@
         "fingerprint": "5f8abc30724c4cd277e1192f0f86b2f2ae8138c807fbe7bc0a2524126ceed6a9",
         "first_seen": "2026-12-22T11:45:47.373666+00:00",
         "id": "dc02e566cd4b13abe37a11369c6d31ca4a2ac43b14f56f9dcf91d0d625f61af4",
-        "last_seen": "2026-12-24T17:49:13.402262+00:00",
+        "last_seen": "2026-12-26T16:31:15.805335+00:00",
         "reason": "Prazo encerrado.",
-        "record": "{\"company\": \"Programa de Estágio - Santa Casa BH\", \"title\": \"Estágio Nível Superior - Serviço de Arquivo e Protocolo\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/11987449\", \"status\": \"rejected\", \"reason\": \"Prazo encerrado.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"programadeestagiosantacasabh.gupy.io\", \"found_at\": \"2026-12-22T11:45:47.373666+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-24T17:49:13.401812+00:00\", \"description_hash\": \"3cee803df811e6151bb25e2c694851ca96a1ba0de8bcfc2ee75590d274fe71a1\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Programa de Estágio - Santa Casa BH\", \"title\": \"Estágio Nível Superior - Serviço de Arquivo e Protocolo\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://programadeestagiosantacasabh.gupy.io/jobs/11987449\", \"status\": \"rejected\", \"reason\": \"Prazo encerrado.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"programadeestagiosantacasabh.gupy.io\", \"found_at\": \"2026-12-22T11:45:47.373666+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-26T16:31:15.804845+00:00\", \"description_hash\": \"3cee803df811e6151bb25e2c694851ca96a1ba0de8bcfc2ee75590d274fe71a1\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -6465,9 +6465,9 @@
         "fingerprint": "04237f994a224e5b2284f7bdd177b1793d43afd4fe6f18bcbbb47f12759d1552",
         "first_seen": "2026-10-14T07:46:15.148212+00:00",
         "id": "f797f41f561ebc1a2e0f0865ad35c4ee7132e3a93634500191b07c7b93162962",
-        "last_seen": "2026-12-24T10:40:04.409061+00:00",
+        "last_seen": "2026-12-26T16:31:09.441178+00:00",
         "reason": "Candidaturas encerradas na página oficial.",
-        "record": "{\"company\": \"Wyntech\", \"title\": \"ANALISTA DE SUPORTE (TI) PLENO P/C8- TJMG (BH-REGIÃO METROPOLITANA)\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12701552\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"wyntech.gupy.io\", \"found_at\": \"2026-10-14T07:46:15.148212+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-24T10:40:04.408632+00:00\", \"description_hash\": \"355c209453e69428ee3870bd4013ebd201433655644eaeb40dc2f805cf33e811\", \"description_reviewed\": true}",
+        "record": "{\"company\": \"Wyntech\", \"title\": \"ANALISTA DE SUPORTE (TI) PLENO P/C8- TJMG (BH-REGIÃO METROPOLITANA)\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://wyntech.gupy.io/jobs/12701552\", \"status\": \"rejected\", \"reason\": \"Candidaturas encerradas na página oficial.\", \"modality\": \"Não informado / precisa confirmar\", \"area\": \"Não informado / precisa confirmar\", \"salary\": \"Não informado / precisa confirmar\", \"benefits\": \"Não informado / precisa confirmar\", \"hours\": \"Não informado / precisa confirmar\", \"course\": \"Não informado / precisa confirmar\", \"semester\": \"Não informado / precisa confirmar\", \"graduation\": \"Não informado / precisa confirmar\", \"activities\": \"Não informado / precisa confirmar\", \"requirements\": \"Não informado / precisa confirmar\", \"desirable\": \"Não informado / precisa confirmar\", \"deadline\": \"Não informado / precisa confirmar\", \"published\": \"Não informado / precisa confirmar\", \"source\": \"wyntech.gupy.io\", \"found_at\": \"2026-10-14T07:46:15.148212+00:00\", \"compatibility\": \"Não informado / precisa confirmar\", \"verified_at\": \"2026-12-26T16:31:09.440624+00:00\", \"description_hash\": \"355c209453e69428ee3870bd4013ebd201433655644eaeb40dc2f805cf33e811\", \"description_reviewed\": true}",
         "status": "rejected"
       },
       {
@@ -6510,8 +6510,8 @@
         "fingerprint": "5592b81f5ccc8bd9fad9cde7d81d493a0f26c1f9ab51d74255a7d12c34f29dab",
         "first_seen": "2026-11-19T22:15:35.780383+00:00",
         "id": "fda3ffdbd8af1b446efda292c9a37114b510456725d6404d08844622639b52b7",
-        "last_seen": "2026-12-22T03:58:18.673102+00:00",
-        "reason": "Revalidação falhou",
+        "last_seen": "2026-12-26T16:31:11.215308+00:00",
+        "reason": "Sem JobPosting público estruturado; não enviar automaticamente.",
         "record": "{\"company\": \"Não informado\", \"title\": \"Não informado\", \"location\": \"Não informado / precisa confirmar\", \"url\": \"https://bronsonhg.wd1.myworkdayjobs.com/newhires/job/Bronson-Healthcare-Group/Bronson-Methodist-Hospital-Patient-Representative-Full-Time_JOB51079\", \"status\": \"pending\", \"reason\": \"Sem JobPosting público estruturado; não enviar automaticamente.\", \"found_at\": \"2026-11-19T22:15:35.780383+00:00\"}",
         "status": "pending"
       },
@@ -6600,7 +6600,7 @@
     "meta": [
       {
         "key": "query_cursor",
-        "value": "132"
+        "value": "148"
       }
     ],
     "runs": [
@@ -9083,6 +9083,14 @@
         "id": 310,
         "started": "2026-12-26T10:17:01.716263+00:00",
         "status": "ok"
+      },
+      {
+        "command": "cloud:live",
+        "detail": null,
+        "finished": null,
+        "id": 311,
+        "started": "2026-12-26T16:30:49.680231+00:00",
+        "status": "running"
       }
     ],
     "sent": [
