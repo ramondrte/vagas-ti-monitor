@@ -9078,11 +9078,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"Systems Intern Belo Horizonte MG\", \"Systems Intern Contagem MG\", \"Systems Intern Nova Lima MG\", \"Systems Intern remoto Brasil\", \"Estágio NOC Belo Horizonte MG\", \"Estágio NOC Contagem MG\", \"Estágio NOC Nova Lima MG\", \"Estágio NOC remoto Brasil\", \"NOC Intern Belo Horizonte MG\", \"NOC Intern Contagem MG\", \"NOC Intern Nova Lima MG\", \"NOC Intern remoto Brasil\", \"Estágio Monitoramento Belo Horizonte MG\", \"Estágio Monitoramento Contagem MG\", \"Estágio Monitoramento Nova Lima MG\", \"Estágio Monitoramento remoto Brasil\"], \"errors\": 0, \"urls\": [], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 29, \"board_failures\": 0, \"fetched\": 29, \"fetch_errors\": 11, \"eligible\": 0, \"rejected\": 15, \"pending\": 14, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2026-12-26T10:17:34.093864+00:00",
         "id": 310,
         "started": "2026-12-26T10:17:01.716263+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
