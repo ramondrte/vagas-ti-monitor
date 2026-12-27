@@ -9174,11 +9174,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"Cybersecurity Intern Belo Horizonte MG\", \"Cybersecurity Intern Contagem MG\", \"Cybersecurity Intern Nova Lima MG\", \"Cybersecurity Intern remoto Brasil\", \"Security Operations Intern Belo Horizonte MG\", \"Security Operations Intern Contagem MG\", \"Security Operations Intern Nova Lima MG\", \"Security Operations Intern remoto Brasil\", \"SOC Intern Belo Horizonte MG\", \"SOC Intern Contagem MG\", \"SOC Intern Nova Lima MG\", \"SOC Intern remoto Brasil\", \"GRC Intern Belo Horizonte MG\", \"GRC Intern Contagem MG\", \"GRC Intern Nova Lima MG\", \"GRC Intern remoto Brasil\"], \"errors\": 0, \"urls\": [\"https://www.linkedin.com/jobs/grc-jobs-new-york\"], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 29, \"board_failures\": 0, \"fetched\": 31, \"fetch_errors\": 9, \"eligible\": 0, \"rejected\": 14, \"pending\": 17, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2026-12-27T15:27:07.488922+00:00",
         "id": 315,
         "started": "2026-12-27T15:26:39.942266+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
