@@ -9378,11 +9378,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"Network Intern remoto Brasil\", \"Estágio Cloud Belo Horizonte MG\", \"Estágio Cloud Contagem MG\", \"Estágio Cloud Nova Lima MG\", \"Estágio Cloud remoto Brasil\", \"Cloud Intern Belo Horizonte MG\", \"Cloud Intern Contagem MG\", \"Cloud Intern Nova Lima MG\", \"Cloud Intern remoto Brasil\", \"Cloud Infrastructure Intern Belo Horizonte MG\", \"Cloud Infrastructure Intern Contagem MG\", \"Cloud Infrastructure Intern Nova Lima MG\", \"Cloud Infrastructure Intern remoto Brasil\", \"Estágio Sistemas Belo Horizonte MG\", \"Estágio Sistemas Contagem MG\", \"Estágio Sistemas Nova Lima MG\"], \"errors\": 0, \"urls\": [], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 27, \"board_failures\": 0, \"fetched\": 36, \"fetch_errors\": 4, \"eligible\": 0, \"rejected\": 22, \"pending\": 14, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2027-01-02T01:17:16.544498+00:00",
         "id": 333,
         "started": "2027-01-02T01:16:34.867759+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
