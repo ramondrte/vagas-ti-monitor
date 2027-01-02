@@ -9459,11 +9459,11 @@
       },
       {
         "command": "cloud:live",
-        "detail": null,
-        "finished": null,
+        "detail": "{\"queries\": 16, \"query_texts\": [\"Estágio Monitoramento remoto Brasil\", \"Monitoring Intern Belo Horizonte MG\", \"Monitoring Intern Contagem MG\", \"Monitoring Intern Nova Lima MG\", \"Monitoring Intern remoto Brasil\", \"Estágio Suporte de TI Belo Horizonte MG\", \"Estágio Suporte de TI Contagem MG\", \"Estágio Suporte de TI Nova Lima MG\", \"Estágio Suporte de TI remoto Brasil\", \"Estágio Suporte Técnico Belo Horizonte MG\", \"Estágio Suporte Técnico Contagem MG\", \"Estágio Suporte Técnico Nova Lima MG\", \"Estágio Suporte Técnico remoto Brasil\", \"Estagiário de Suporte Belo Horizonte MG\", \"Estagiário de Suporte Contagem MG\", \"Estagiário de Suporte Nova Lima MG\"], \"errors\": 0, \"urls\": [], \"note\": \"RSS complementar; listagens oficiais e análise local executadas por sources.py.\", \"board_urls\": 25, \"board_failures\": 0, \"fetched\": 29, \"fetch_errors\": 11, \"eligible\": 0, \"rejected\": 15, \"pending\": 14, \"new_jobs\": 0, \"sent\": false}",
+        "finished": "2027-01-02T15:28:56.522018+00:00",
         "id": 335,
         "started": "2027-01-02T15:28:30.929477+00:00",
-        "status": "running"
+        "status": "ok"
       }
     ],
     "sent": [
